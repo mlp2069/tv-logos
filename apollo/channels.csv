@@ -196,7 +196,7 @@ channel_id,category,channel,logo,status
 215702,US,Caracol Internacional,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/caracol-internacional.png,auto
 215787,US,History en Espanol US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/history-en-espanol.png,auto
 265533,US,Baby First US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/baby-first.png,auto
-557772,US,Snowball Derby at Five Flags @ Dec 3 10:30 AM :Flo Racing  02,,missing
+557772,US,UK (MAX 047) |  (2098-12-31 13:00:03),,missing
 681006,US,At Home with Family Handyman US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/at-home-with-family-handyman.png,auto
 681018,US,Billiard TV US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/billiard-tv.png,auto
 681024,US,C-SPAN 3,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/c-span-3.png,auto
@@ -370,15 +370,11 @@ channel_id,category,channel,logo,status
 366,Canada,Global Montreal Quebec,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada/global-montreal-quebec.png,auto
 367,Canada,Global National,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada/global-national.png,auto
 368,Canada,GLOBAL NEWS,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada/global-news.png,auto
-371,Canada,Global Toronto CA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada/global-toronto.png,auto
-372,Canada,Golf Channel CA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada/golf-channel-canada.png,set-manually
 373,Canada,H2 CA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada/h2.png,auto
 374,Canada,HBO 1 CA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada/hbo-1.png,auto
 375,Canada,HBO 2 (East) CA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada/hbo-2-canada.png,set-manually
 376,Canada,HGTV,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada/hgtv-canada.png,set-manually
-378,Canada,Hollywood Suite 00s,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada/hollywood-suite-00s.png,auto
 379,Canada,Hollywood Suite 70s,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada/hollywood-suite-70s.png,auto
-381,Canada,Hollywood Suite 90s,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada/hollywood-suite-90s.png,auto
 382,Canada,HPItv,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada/hpitv.png,auto
 384,Canada,Lifetime TV,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada/lifetime-tv.png,auto
 385,Canada,Love Nature CA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada/love-nature.png,auto
@@ -431,7 +427,6 @@ channel_id,category,channel,logo,status
 2186629,Canada,Global BC CA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada/global-bc.png,auto
 2186641,Canada,History CA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada/history.png,auto
 2186668,Canada,Showcase CA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada/showcase.png,auto
-2324301,Canada,France 24,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada/france-24.png,auto
 2878997,Canada,Bein Sports CA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada/bein-sports.png,auto
 4641659,Canada,CHCH Hamilton CA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada/chch-hamilton.png,auto
 4641684,Canada,CTV News CA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada/ctv-news.png,auto
@@ -451,7 +446,6 @@ channel_id,category,channel,logo,status
 5165203,Canada,TVA Quebec CA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada/tva-quebec.png,auto
 5361172,Canada,Sudbury CTV News CA,,missing
 5439864,Canada,CTV Yorkton CA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada/ctv-yorkton.png,auto
-6366582,Canada,FOX News,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada/fox-news-canada.png,set-manually
 6730534,Canada,One Soccer,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada/one-soccer.png,auto
 7061197,Canada,Meteo Media,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada/meteo-media.png,auto
 428,US Local,ABC (KABC) Los Angeles CA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/abc-los-angeles.png,auto
@@ -949,7 +943,6 @@ channel_id,category,channel,logo,status
 4663355,US Local,Repretel 6 CR US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/repretel-6-cr.png,auto
 4663356,US Local,Scripps Sports Las Vegas US,,missing
 4751145,US Local,FOX (WTWCDT2) Tallahassee FL,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/fox-tallahassee-fl.png,auto
-4778440,US Local,Hayatovci WA US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/hayatovci-wa.png,auto
 4824089,US Local,ABC (WMDT) Salisbury MD,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/abc-salisbury-md.png,auto
 4824097,US Local,ABC (WPBF) West Palm Beach FL,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/abc-west-palm-beach-fl.png,auto
 4824121,US Local,ABC (WTXL) Tallahassee FL,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/abc-tallahassee-fl.png,auto
@@ -1128,65 +1121,74 @@ channel_id,category,channel,logo,status
 6951431,US Local,Spectrum News Central NY US,,missing
 6958177,US Local,Spectrum News 1 Dayton US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/spectrum-news-1-dayton.png,auto
 7002268,US Local,Spectrum News 1 Cleveland US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/spectrum-news-1-cleveland.png,auto
-7285263,US Local,KOAA News 5 Colorado US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/koaa-news-5-colorado.png,auto
-7284317,US Local,KOAA News 5 Colorado US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/koaa-news-5-colorado.png,auto
 7310637,US Local,CBS East,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/cbs.png,auto
 7334925,US Local,Kanal D 2 RO,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/kanal-d-2.png,auto
-7380613,US Local,7Flix Melbourne,,missing
-7400785,US Local,Paramount+,,missing
+7380613,US Local,7Flix Melbourne,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/7flix-melbourne.png,auto
+7400785,US Local,Paramount+,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/paramount-plus.png,auto
 7430888,US Local,ITV Meridian Thamesvalley,,missing
-7436889,US Local,BBC One North West,,missing
-7442683,US Local,7mate Melbourne,,missing
-7456609,US Local,Ekushey Television (ETV) BD,,missing
+7436889,US Local,BBC One North West,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/bbc-one-north-west.png,auto
+7442683,US Local,7mate Melbourne,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/7mate-melbourne.png,auto
 7475840,US Local,E! UK,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/e-us-local.png,set-manually
-7483984,US Local,Spectrum News 1 Cincinnati US,,missing
-7483988,US Local,Spectrum News 1 Toledo US,,missing
+7483984,US Local,Spectrum News 1 Cincinnati US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/spectrum-news-1-cincinnati.png,auto
+7483988,US Local,Spectrum News 1 Toledo US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/spectrum-news-1-toledo.png,auto
 7482811,US Local,IRIB TV 3 IR,,missing
 7497138,US Local,CW (WPCW) Pittsburgh PA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/cw-pittsburgh-pa.png,auto
-7497359,US Local,NBC (KTVF) Fairbanks AK,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/nbc-fairbanks-ak.png,auto
 7496082,US Local,CW (WPCW) Pittsburgh PA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/cw-pittsburgh-pa.png,auto
-7496458,US Local,NBC (KTVF) Fairbanks AK,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/nbc-fairbanks-ak.png,auto
-7510723,US Local,FOX (WTVCDT2) Chattanooga TN,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/fox-chattanooga-tn.png,auto
 7510861,US Local,NBC (WETM) Elmira NY,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/nbc-elmira-ny.png,auto
-7510932,US Local,NBC WLUC TV 6 Mi US,,missing
-7509701,US Local,FOX (WTVCDT2) Chattanooga TN,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/fox-chattanooga-tn.png,auto
+7510932,US Local,NBC WLUC TV 6 Mi US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/nbc-wluc-tv-6-mi.png,auto
 7509956,US Local,NBC (WETM) Elmira NY,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/nbc-elmira-ny.png,auto
-7510023,US Local,NBC WLUC TV 6 Mi US,,missing
-7541158,US Local,7TWO Sydney,,missing
+7510023,US Local,NBC WLUC TV 6 Mi US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/nbc-wluc-tv-6-mi.png,auto
+7541158,US Local,7TWO Sydney,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/7two-sydney.png,auto
 7560808,US Local,SBS 9,,missing
 7567535,US Local,TFC,,missing
 7579406,US Local,Colors,,missing
-7586765,US Local,TVES canal 10 SV,,missing
-7591797,US Local,Acasa RO,,missing
-7592082,US Local,E GR,,missing
+7586765,US Local,TVES canal 10 SV,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/tves-canal-10-sv.png,auto
+7591797,US Local,Acasa RO,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada-french/casa.png,unverified
 7592360,US Local,Mbc Action,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/mbc-action.png,auto
-7599152,US Local,(SP2) Latin TeleXitos (WNJU) US,,missing
+7599152,US Local,(SP2) Latin TeleXitos (WNJU) US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/latin-telexitos.png,auto
 7599303,US Local,Bay News 9,,missing
-7599454,US Local,Channel 38 WSBK Boston US,,missing
-7599613,US Local,Hallmark Channel (West) US,,missing
+7599454,US Local,Channel 38 WSBK Boston US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/channel-38-wsbk-boston.png,auto
+7599613,US Local,Hallmark Channel (West) US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/hallmark-channel.png,unverified
 7599621,US Local,METVN KAZA (LA),,missing
-7599816,US Local,Spectrum News 1 Columbus US,,missing
-7599826,US Local,"WHDH Boston, MA",,missing
-7597974,US Local,(SP2) Latin TeleXitos (WNJU) US,,missing
+7599816,US Local,Spectrum News 1 Columbus US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/spectrum-news-1-cincinnati.png,set-manually
+7599826,US Local,"WHDH Boston, MA",https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/whdh-boston-ma.png,auto
+7597974,US Local,(SP2) Latin TeleXitos (WNJU) US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/latin-telexitos.png,auto
 7598725,US Local,METVN KAZA (LA),,missing
 7606123,US Local,CW (KLCW) Lubbock TX,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/cw-lubbock-tx.png,auto
-7606306,US Local,NBC (KATH) Juneau AK,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/nbc-juneau-ak.png,auto
-7606314,US Local,NBC (KFYR) Bismarck ND,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/nbc-bismarck-nd.png,auto
-7606330,US Local,NBC (KPLC) Lake Charles LA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/nbc-lake-charles-la.png,auto
-7606341,US Local,NBC (KSNB) Hastings NE,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/nbc-hastings-ne.png,auto
-7606447,US Local,NBC (WTWC) Tallahassee FL,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/nbc-tallahassee-fl.png,auto
 7606452,US Local,NBC (WWLP) Springfield MA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/nbc-springfield-ma.png,auto
 7605071,US Local,CW (KLCW) Lubbock TX,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/cw-lubbock-tx.png,auto
-7605404,US Local,NBC (KATH) Juneau AK,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/nbc-juneau-ak.png,auto
-7605412,US Local,NBC (KFYR) Bismarck ND,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/nbc-bismarck-nd.png,auto
-7605428,US Local,NBC (KPLC) Lake Charles LA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/nbc-lake-charles-la.png,auto
-7605439,US Local,NBC (KSNB) Hastings NE,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/nbc-hastings-ne.png,auto
-7605540,US Local,NBC (WTWC) Tallahassee FL,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/nbc-tallahassee-fl.png,auto
 7605545,US Local,NBC (WWLP) Springfield MA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/nbc-springfield-ma.png,auto
-7605604,US Local,Plama Plus RS,,missing
-7605622,US Local,Pureflix TV,,missing
+7605622,US Local,Pureflix TV,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/pureflix-tv.png,auto
 7618028,US Local,VTM,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/vtm.png,auto
-7624259,US Local,Kabel Eins Classic,,missing
+7631016,US Local,La Trois,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/la-trois.png,auto
+7650962,US Local,FOX (WTVCDT2) Chattanooga TN,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/fox-chattanooga-tn.png,unverified
+7651064,US Local,NBC (KTVF) Fairbanks AK,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/nbc-fairbanks-ak.png,unverified
+7649515,US Local,Abu Dhabi TV,,missing
+7649945,US Local,FOX (WTVCDT2) Chattanooga TN,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/fox-chattanooga-tn.png,unverified
+7650079,US Local,MBC 5 AR,,missing
+7650081,US Local,MBC Drama,,missing
+7650084,US Local,MBC MASR 1,,missing
+7650162,US Local,NBC (KTVF) Fairbanks AK,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/nbc-fairbanks-ak.png,unverified
+7650315,US Local,Plama Plus RS,,missing
+7650399,US Local,SRF 1,,missing
+7650424,US Local,TG4,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/tg4.png,auto
+7662905,US Local,ABC Spark CA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/abc-spark.png,auto
+7668900,US Local,E GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada/e.png,unverified
+7669144,US Local,Kabel Eins Classic,,missing
+7680426,US Local,La Une,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/la-une.png,auto
+7734396,US Local,CVM,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/cvm.png,unverified
+7741047,US Local,KOAA News 5 Colorado US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/koaa-news-5-colorado.png,unverified
+7741100,US Local,NBC (KSNB) Hastings NE,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/nbc-hastings-ne.png,unverified
+7740117,US Local,KOAA News 5 Colorado US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/koaa-news-5-colorado.png,unverified
+7740206,US Local,NBC (KSNB) Hastings NE,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/nbc-hastings-ne.png,unverified
+7746708,US Local,NBC (KFYR) Bismarck ND,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/nbc-bismarck-nd.png,unverified
+7746840,US Local,NBC (WTWC) Tallahassee FL,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/nbc-tallahassee-fl.png,unverified
+7745813,US Local,NBC (KFYR) Bismarck ND,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/nbc-bismarck-nd.png,unverified
+7745940,US Local,NBC (WTWC) Tallahassee FL,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/nbc-tallahassee-fl.png,unverified
+7751338,US Local,NBC (KATH) Juneau AK,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/nbc-juneau-ak.png,unverified
+7751362,US Local,NBC (KPLC) Lake Charles LA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/nbc-lake-charles-la.png,unverified
+7750441,US Local,NBC (KATH) Juneau AK,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/nbc-juneau-ak.png,unverified
+7750465,US Local,NBC (KPLC) Lake Charles LA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/nbc-lake-charles-la.png,unverified
 1012,Documentary,Animal Planet UK,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/animal-planet.png,auto
 1014,Documentary,Discovery Channel (East) US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/discovery-channel-us.png,set-manually
 1016,Documentary,Discovery Channel CA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/discovery-channel-us.png,set-manually
@@ -1240,7 +1242,6 @@ channel_id,category,channel,logo,status
 4700942,Documentary,Discovery Turbo UK,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/documentary/discovery-turbo.png,auto
 5167123,Documentary,American Heroes Channel CA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada/american-heroes-channel.png,auto
 5189711,Documentary,TRT BELGESEL HD HAM,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/documentary/trt-belgesel-ham.png,auto
-5189712,Documentary,TRT BELGESEL LOCAL,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/documentary/trt-belgesel-local.png,auto
 5196442,Documentary,Discovery Channel,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada/discovery-channel.png,auto
 5196455,Documentary,Discovery NO,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/documentary/discovery.png,auto
 5209768,Documentary,Discovery Channel,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada/discovery-channel.png,auto
@@ -1256,18 +1257,13 @@ channel_id,category,channel,logo,status
 6368551,Documentary,Animal Planet (East) US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/animal-planet.png,auto
 6368650,Documentary,Oxygen (East) US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/oxygen.png,auto
 6368651,Documentary,Oxygen (West) US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/oxygen.png,auto
-6375298,Documentary,A&E,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/documentary/a-e-documentary.png,set-manually
 6526929,Documentary,Discovery History UK,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/documentary/discovery-history.png,auto
 6642955,Documentary,Nat Geo Wild,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada/nat-geo-wild.png,auto
 6655857,Documentary,Discovery FI,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/documentary/discovery-documentary-2.png,set-manually
 6757778,Documentary,Crime Investigation,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/documentary/crime-investigation-documentary.png,set-manually
 6777679,Documentary,BBC Earth,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada/bbc-earth.png,auto
 6833247,Documentary,Spiegel TV Wissen,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/documentary/spiegel-tv-wissen.png,auto
-6921051,Documentary,Discovery Velocity CA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/documentary/discovery-velocity.png,auto
-6933291,Documentary,History,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada/history.png,auto
 6945678,Documentary,PBS America UK,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/documentary/pbs-america.png,auto
-7141265,Documentary,Discovery IT,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/documentary/discovery.png,auto
-7161318,Documentary,National Geographic Wild,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/documentary/national-geographic-wild-documentary-2.png,set-manually
 1050,Music,MTV 2 US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/mtv-2.png,auto
 1054,Music,MTV Classic US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/music/mtv-classic-music.png,set-manually
 1061,Music,Music Choice Alternative,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/music/music-choice-alternative.png,auto
@@ -1332,12 +1328,12 @@ channel_id,category,channel,logo,status
 6851792,Music,RTL Crime DE,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/music/rtl-crime-music.png,set-manually
 7038967,Music,Star Folk,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/music/star-folk.png,auto
 7148505,Music,Folk plus,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/music/folk-plus.png,auto
-7250417,Music,DIY Network CA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/music/diy-network.png,auto
 7356403,Music,Music Choice Rap 2000,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/music/music-choice-rap-2000.png,auto
 7572168,Music,Animal Planet,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/music/animal-planet-music.png,set-manually
-7572276,Music,Nickelodeon CA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/music/nickelodeon-music.png,set-manually
-7578856,Music,Bravo,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/music/bravo-music.png,set-manually
 7625960,Music,Etno RO,,missing
+7662587,Music,ABC Spark CA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/abc-spark.png,auto
+7709901,Music,FOX News,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/fox-news.png,unverified
+7722041,Music,DIY Network CA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/music/diy-network.png,unverified
 1083,News,ABC News Live,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/abc-news-live.png,auto
 1084,News,AccuWeather,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/news/accuweather.png,auto
 1085,News,BBC News,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/news/bbc-news.png,auto
@@ -1370,7 +1366,7 @@ channel_id,category,channel,logo,status
 682376,News,Bloomberg BNN CA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/news/bloomberg-bnn-news.png,set-manually
 682380,News,C-SPAN 3,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/c-span-3.png,auto
 682385,News,CGTN News,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/news/cgtn-news.png,auto
-682387,News,Channel 11 Kan Subs,,missing
+682387,News,Channel 11 Kan Subs,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/israel/channel-11-kan.png,unverified
 682391,News,ChannelsTV TG,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/news/channelstv-tg.png,auto
 682394,News,CNBC Africa,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/news/cnbc-africa.png,auto
 682404,News,CNN International CO,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/news/cnn-international-co.png,auto
@@ -1379,8 +1375,8 @@ channel_id,category,channel,logo,status
 682419,News,ERT News GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/news/ert-news.png,auto
 682421,News,Euronews AR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/news/euronews-ar.png,auto
 682432,News,Franceinfo FR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/news/franceinfo.png,auto
-682438,News,Global News Winnipeg,,missing
-682451,News,Melbourne ABC News,,missing
+682438,News,Global News Winnipeg,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada/global-news-winnipeg.png,unverified
+682451,News,Melbourne ABC News,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/australia/melbourne-abc-news.png,unverified
 682469,News,News Center 1 KNBN US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/news-center-1-knbn.png,auto
 682473,News,NHK world,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/nhk-world.png,auto
 682476,News,Obieqtivi TV GE,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/news/obieqtivi-tv-ge.png,auto
@@ -1393,20 +1389,15 @@ channel_id,category,channel,logo,status
 1415368,News,JNN,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/news/jnn.png,auto
 2254423,News,РБК,,missing
 2259916,News,RT US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/news/rt.png,auto
-2325408,News,France 24,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada/france-24.png,auto
 2413230,News,LCN CA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/news/lcn.png,auto
 3568409,News,Sky News Arabia,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/news/sky-news-arabia.png,auto
-3621394,News,Arise NG,,missing
-4187142,News,Geo News PK,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/news/geo-news-pk.png,auto
+3621394,News,Arise NG,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/africa/arise-ng.png,unverified
 4229278,News,Teleformula,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/news/teleformula.png,auto
 4492609,News,Sky News,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/news/sky-news.png,auto
 4641508,News,CTV News CA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/news/ctv-news-news.png,set-manually
 4692691,News,Romania TV,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/news/romania-tv.png,auto
 4976692,News,NTV CJON,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada/ntv-cjon.png,auto
 4976729,News,The News forum,,missing
-5187530,News,TRT HABER HD HAM,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/news/trt-haber-ham.png,auto
-5187533,News,TVI 24 PT,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/news/tvi-24.png,auto
-5194194,News,Canal 24hs España CL,,missing
 5194261,News,LCP,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/news/lcp.png,auto
 5361012,News,Sudbury CTV News CA,,missing
 5374573,News,Bloomberg UK,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/bloomberg.png,auto
@@ -1414,9 +1405,7 @@ channel_id,category,channel,logo,status
 6157990,News,Alsat M,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/news/alsat-m.png,auto
 6330480,News,Nato Summit 2026 US,,missing
 6366320,News,ABC (WPLG) Miami FL,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/abc-miami-fl.png,auto
-6366397,News,FOX News,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/fox-news.png,auto
 6366434,News,"NBC (WPTZ) Plattsburg, NY CA",https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/nbc-plattsburg-ny.png,auto
-6603596,News,HCH HON,,missing
 6653784,News,Прямий HD UA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/news/ua-news.png,set-manually
 6660286,News,Эспресо TV UA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/news/tv-ua.png,auto
 6660287,News,Эспресо ТВ HD UA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/news/ua-news-2.png,set-manually
@@ -1452,7 +1441,6 @@ channel_id,category,channel,logo,status
 1160,Sports,Fox Sports 2,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/fox-sports-2.png,auto
 1161,Sports,Fox Sports News AU,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/fox-sports-news.png,auto
 1162,Sports,Fubo Sports 1,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/fubo-sports-1.png,auto
-1165,Sports,Golf Channel CA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/golf-channel.png,auto
 1166,Sports,Golf Channel US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/golf-channel.png,auto
 1167,Sports,Marquee Sports Network US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/marquee-sports-network.png,auto
 1168,Sports,MASN,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/masn.png,auto
@@ -1469,7 +1457,6 @@ channel_id,category,channel,logo,status
 1182,Sports,NBC Sports California,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/nbc-sports-california.png,auto
 1183,Sports,NBC Sports Chicago,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/nbc-sports-chicago.png,auto
 1184,Sports,NBC Sports Chicago Plus,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/nbc-sports-chicago-plus.png,auto
-1186,Sports,NBC Sports Philadelphia,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/nbc-sports-philadelphia.png,auto
 1188,Sports,NBC Sports Washington,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/nbc-sports-washington.png,auto
 1189,Sports,New England Sports Network Plus,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/new-england-sports-network-plus.png,auto
 1190,Sports,New England Sports Network US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/new-england-sports-network.png,auto
@@ -1521,7 +1508,6 @@ channel_id,category,channel,logo,status
 682539,Sports,América Sports AR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/amrica-sports-ar.png,auto
 682555,Sports,Arryadia,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/arryadia.png,auto
 682558,Sports,Barca TV,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/barca-tv.png,auto
-682571,Sports,beIN Sports 2 AU,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/bein-sports-2.png,auto
 682581,Sports,beIN SPORTS MAX 10,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/bein-sports-max-10.png,auto
 682584,Sports,beIN SPORTS MAX 6,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/bein-sports-max-6.png,auto
 682585,Sports,beIN SPORTS MAX 7,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/bein-sports-max-7.png,auto
@@ -1585,13 +1571,11 @@ channel_id,category,channel,logo,status
 682941,Sports,TUDNxtra 8,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/tudnxtra-8.png,auto
 682942,Sports,TUDNxtra 9,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/tudnxtra-9.png,auto
 682945,Sports,TVA Sports 1 CA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/tva-sports-1.png,auto
-682947,Sports,TVA Sports CA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/tva-sports.png,auto
 682964,Sports,Xsport HD UA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/xsport-ua.png,auto
 682976,Sports,Матч! Планета,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/x-sports.png,set-manually
 854694,Sports,beIN SPORTS MAX 9,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/bein-sports-max-9.png,auto
 1385476,Sports,Sky Calcio 1,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/sky-calcio-1.png,auto
 1390967,Sports,Sportsnet West CA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/sportsnet-west.png,auto
-1869228,Sports,RDS 2 FR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/rds-2.png,auto
 2175429,Sports,Premier 2 UK,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/premier-2.png,auto
 2188147,Sports,Sky Sports News,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/sky-sports-news.png,auto
 2188191,Sports,Super Sport Cricket,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/super-sport-cricket.png,auto
@@ -1622,12 +1606,11 @@ channel_id,category,channel,logo,status
 4028518,Sports,Eurosport 5 IT,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/eurosport-5.png,auto
 4028519,Sports,Eurosport 6 IT,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/eurosport-6.png,auto
 4028545,Sports,Inter TV IT,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/inter-tv.png,auto
-4028548,Sports,Ligue1+,,missing
+4028548,Sports,Ligue1+,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/france/ligue1-plus.png,unverified
 4028567,Sports,Milan TV IT,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/milan-tv.png,auto
 4126587,Sports,Sport ONE,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/sport-one.png,auto
 4126667,Sports,UzSport UZ,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/uzsport-uz.png,auto
 4126683,Sports,Матч Премьер,,missing
-4191405,Sports,Star Sport Select 2,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/star-sport-select-2.png,auto
 4311579,Sports,COSMOTE SPORT 8 GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/cosmote-sport-8.png,auto
 4583683,Sports,Radio TV Serie A,,missing
 4664843,Sports,Canal+ Sport 5,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/canal-plus-sport-5.png,auto
@@ -1647,12 +1630,9 @@ channel_id,category,channel,logo,status
 5079554,Sports,ESPN,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/espn.png,auto
 5079596,Sports,FOX Sports,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/fox-sports.png,auto
 5190890,Sports,Benfica TV PT,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/benfica-tv.png,auto
-5190894,Sports,Bola TV,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/bola-tv.png,auto
 5190932,Sports,Eleven Sports 3 PT,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/eleven-sports-3.png,auto
-5191211,Sports,TRT SPOR HD HAM,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/trt-spor-ham.png,auto
 5197768,Sports,Eleven Sports 2,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/eleven-sports-2.png,auto
 5197770,Sports,Eleven Sports 3 PL,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/eleven-sports-3.png,auto
-5204640,Sports,COSMOTE SPORT 9 GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/cosmote-sport-9.png,auto
 5211164,Sports,Fox Sports 503 AU,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/fox-sports-503.png,auto
 5279993,Sports,TVA Sports 2 CA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/tva-sports-2.png,auto
 5337321,Sports,TNT Sports Ultimate,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/tnt-sports-ultimate.png,auto
@@ -1660,14 +1640,9 @@ channel_id,category,channel,logo,status
 5523160,Sports,Premiere 7 BR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/premiere-7-br.png,auto
 5593865,Sports,Fox LEAGUE AU,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/fox-league.png,auto
 5631442,Sports,M. Liga de Campeones 1,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/m-liga-de-campeones-1.png,auto
-5643964,Sports,Ginx eSports TV CA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/ginx-esports-tv.png,auto
 5719654,Sports,COSMOTE SPORT 4 GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/cosmote-sport-4.png,auto
-5883105,Sports,Sony Ten 1,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/sony-ten-1.png,auto
-5883107,Sports,Sony Ten 3,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/sony-ten-3.png,auto
-5904211,Sports,Win Sports,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/win-sports.png,auto
 5924742,Sports,TVR Sport RO,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/tvr-sport.png,auto
 5963202,Sports,beIN Sports 04 AR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/bein-sports-04-ar.png,auto
-6011008,Sports,RMC Sport 1 FR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/rmc-sport-1.png,auto
 6027674,Sports,Sky Sports Arena,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/sky-sports-arena.png,auto
 6038938,Sports,Sky Sports 1 UK,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/sky-sports-1.png,auto
 6038939,Sports,Sky Sports 2 UK,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/sky-sports-2.png,auto
@@ -1677,14 +1652,11 @@ channel_id,category,channel,logo,status
 6310120,Sports,Fox Footy AU,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/fox-footy.png,auto
 6310129,Sports,Fox Sports 505 AU,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/fox-sports-505.png,auto
 6310266,Sports,Sky Sport Premier League NZ,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/sky-sport-premier-league-nz.png,auto
-6370003,Sports,Premiere 2,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/premiere-2.png,auto
 6370028,Sports,SHOXBET (West) US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/shoxbet.png,auto
 6451159,Sports,Flow Sports,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/flow-sports.png,auto
 6528180,Sports,beIN SPORTS MAX 5,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/bein-sports-max-5.png,auto
 6528398,Sports,Sky Calcio 2,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/sky-calcio-2.png,auto
 6528444,Sports,Sport Klub,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/sport-klub.png,auto
-6547861,Sports,Star Sports 1,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/star-sports-1.png,auto
-6547923,Sports,WooHoo,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/woohoo.png,auto
 6567483,Sports,Premier 1 UK,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/premier-1.png,auto
 6580735,Sports,OLPLAY FR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/olplay.png,auto
 6594383,Sports,NHL Center Ice Plus 15,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/nhl-center-ice-plus-15.png,auto
@@ -1695,17 +1667,13 @@ channel_id,category,channel,logo,status
 6663625,Sports,Canal Sport 4,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/canal-sport-4.png,auto
 6690157,Sports,TNT SportX 5 UK,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/tnt-sportx-5.png,auto
 6734099,Sports,One Soccer,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada/one-soccer.png,auto
-6840325,Sports,Star Sport Select 1,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/star-sport-select-1.png,auto
 6845835,Sports,DAZN 2 ES,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/dazn-2.png,auto
 6846001,Sports,Red Bull TV: Extreme Sports,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/red-bull-tv-extreme-sports.png,auto
 6846134,Sports,TVG 2 Horse Racing US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/tvg-2-horse-racing.png,auto
 6852501,Sports,beIN Sports 08 AR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/bein-sports-08-ar.png,auto
 6852596,Sports,Eurosport 1 UK,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/eurosport-1.png,auto
 6852729,Sports,RMC Sport 2 FR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/rmc-sport-2.png,auto
-6852764,Sports,Sky Sports Austria 1,,missing
-6870016,Sports,COSMOTE SPORT 7 GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/cosmote-sport-7.png,auto
 6877117,Sports,Nova Sports Premier League GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/nova-sports-premier-league.png,auto
-6877119,Sports,NovaSports Prime GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/novasports-prime.png,auto
 6884099,Sports,Nova Sports 6 GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/nova-sports-6.png,auto
 6904435,Sports,MSG 2 US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/msg-2.png,auto
 6965257,Sports,Red Bull TV UK,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/red-bull-tv.png,auto
@@ -1800,7 +1768,7 @@ channel_id,category,channel,logo,status
 683062,Entertainment,2M,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/2m.png,auto
 683071,Entertainment,9 Gem Sydney,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/9-gem-sydney.png,auto
 683072,Entertainment,9 GO Sydney,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/9-go-sydney.png,auto
-683076,Entertainment,9 Sydney,,missing
+683076,Entertainment,9 Sydney,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/australia/9-sydney.png,unverified
 683093,Entertainment,ABC (KEYT) Santa Barbara CA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/abc-santa-barbara.png,auto
 683099,Entertainment,"ABC (KHBS/KHOG) Ft. Smith, Fayetteville AR",https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/abc-ft-smith-fayetteville-ar.png,auto
 683108,Entertainment,ABC (KLTV) Tyler TX,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/abc-tyler-tx.png,auto
@@ -1893,10 +1861,10 @@ channel_id,category,channel,logo,status
 684042,Entertainment,PBS WETP TN US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/pbs-wetp-tn.png,auto
 684043,Entertainment,Peachtree TV (WPCHTV) Atlanta,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/peachtree-tv-atlanta.png,auto
 684056,Entertainment,Planet TV SI,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/planet-tv-si.png,auto
-684071,Entertainment,Punjabi Jus one,,missing
+684071,Entertainment,Punjabi Jus one,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/india/punjabi-jus-one.png,unverified
 684086,Entertainment,Rik Sat GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/rik.png,auto
 684087,Entertainment,Rogers Guelph,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/rogers-guelph-entertainment.png,set-manually
-684088,Entertainment,Rogers Kitchener,,missing
+684088,Entertainment,Rogers Kitchener,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada/rogers-kitchener.png,unverified
 684089,Entertainment,Rotana Khalijiah,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/rotana-khalijiah.png,auto
 684092,Entertainment,RTE 2 IE,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/rte-2-ie.png,auto
 684105,Entertainment,RTP Africa PT,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/rtp-africa.png,auto
@@ -1933,7 +1901,6 @@ channel_id,category,channel,logo,status
 1726920,Entertainment,Roya TV,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/roya-tv.png,auto
 1732401,Entertainment,TV 24 CH,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/tv-24.png,auto
 1823173,Entertainment,Al Aoula,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/aoula.png,auto
-1870636,Entertainment,V Quebec,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/v-quebec.png,auto
 2188315,Entertainment,A&E (East) US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/documentary/a-e-documentary.png,set-manually
 2188373,Entertainment,ABC (WABC) New York NY,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/abc-new-york-ny.png,auto
 2188498,Entertainment,BBC America,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/bbc-america.png,auto
@@ -1942,7 +1909,7 @@ channel_id,category,channel,logo,status
 2188933,Entertainment,FX Networks (East) US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/fx-networks.png,auto
 2188946,Entertainment,Global BC CA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/global-bc-entertainment.png,set-manually
 2188963,Entertainment,Hallmark Channel (East) US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/hallmark-channel.png,auto
-2188977,Entertainment,ICI Quebec,,missing
+2188977,Entertainment,ICI Quebec,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada-french/ici-quebec.png,unverified
 2189182,Entertainment,NBC (WNBC) New York NY,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/nbc-new-york-ny.png,auto
 2189248,Entertainment,Paramount Network (East) US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/paramount-network.png,auto
 2189349,Entertainment,Showcase CA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/showcase-entertainment.png,set-manually
@@ -2004,12 +1971,11 @@ channel_id,category,channel,logo,status
 5171750,Entertainment,ICI Radio-Canada,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/ici-radio-canada.png,auto
 5172236,Entertainment,Virgin Media Two,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/virgin-media-two.png,auto
 5178042,Entertainment,ERT World,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/ert-world.png,auto
-5187887,Entertainment,Azores TV by VITEC,,missing
+5187887,Entertainment,Azores TV by VITEC,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/portuguese/azores-tv-by-vitec.png,unverified
 5188157,Entertainment,Energy,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/energy.png,auto
-5188797,Entertainment,TRT 1 HD HAM,,missing
+5188797,Entertainment,TRT 1 HD HAM,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/turkey/trt-1-ham.png,unverified
 5194494,Entertainment,+2 UA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/ua-entertainment.png,set-manually
 5194496,Entertainment,1+1 International UA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/1-1-international-ua.png,auto
-5195162,Entertainment,GUNEYDOGU TV TR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/guneydogu-tv.png,auto
 5195179,Entertainment,ICTV UA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/ictv-ua.png,auto
 5195532,Entertainment,RTL 8,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/rtl-8.png,auto
 5195603,Entertainment,TLC Norge NO,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/tlc-norge.png,auto
@@ -2033,9 +1999,6 @@ channel_id,category,channel,logo,status
 5467929,Entertainment,TV5,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/tv5.png,auto
 5473979,Entertainment,NBC (KGNS) Laredo TX,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/nbc-laredo-tx.png,auto
 5480702,Entertainment,Mega Cosmos,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/mega-cosmos.png,auto
-5480704,Entertainment,MELTEM TV TR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/meltem-tv.png,auto
-5481024,Entertainment,STAR Channel FI,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/star-channel.png,auto
-5481041,Entertainment,TeleProgreso HN,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/teleprogreso-hn.png,auto
 5590509,Entertainment,10 Bold Sydney,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/10-bold-sydney.png,auto
 5661157,Entertainment,ABC (KAMC) Lubbock TX,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/abc-lubbock-tx.png,auto
 5661166,Entertainment,ABC (KERO) Bakersfield CA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/abc-bakersfield.png,auto
@@ -2046,7 +2009,6 @@ channel_id,category,channel,logo,status
 5797284,Entertainment,Kairali TV,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/kairali-tv.png,auto
 5816983,Entertainment,ORF 2,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/orf-2.png,auto
 5872796,Entertainment,GREAT! tv,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/great-tv.png,auto
-5901366,Entertainment,Teleantioquia CO,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/teleantioquia-co.png,auto
 5984336,Entertainment,TV Plus,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/tv-plus.png,auto
 5984337,Entertainment,TV Sonce,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/tv-sonce.png,auto
 5989696,Entertainment,Club RTL,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/club-rtl.png,auto
@@ -2058,7 +2020,6 @@ channel_id,category,channel,logo,status
 6103329,Entertainment,Sandzacka TV Mreza RS,,missing
 6184361,Entertainment,Spike,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/spike.png,auto
 6226665,Entertainment,9 Perth,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/9-perth.png,auto
-6244057,Entertainment,CVM,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/cvm.png,auto
 6342012,Entertainment,BBC Two Northern Ireland,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/bbc-two-northern-ireland.png,auto
 6366676,Entertainment,ABC (KAKE) Wichita KS,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/abc-wichita-ks.png,auto
 6366683,Entertainment,ABC (KCAU) Sioux City IA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/abc-sioux-city-ia.png,auto
@@ -2186,7 +2147,6 @@ channel_id,category,channel,logo,status
 6367724,Entertainment,TBS West,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/tbs-west.png,auto
 6367732,Entertainment,Telemundo (KCSO) Sacramento CA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/telemundo-sacramento.png,auto
 6367809,Entertainment,WCTX (MyTV9) CT US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/wctx-ct.png,auto
-6374412,Entertainment,RedeTV!,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/redetv.png,auto
 6379586,Entertainment,9 Rush Melbourne,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/9-rush-melbourne.png,auto
 6406624,Entertainment,Record TV,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/record-tv.png,auto
 6467941,Entertainment,CCN TV6,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/ccn-tv6.png,auto
@@ -2250,29 +2210,30 @@ channel_id,category,channel,logo,status
 6887735,Entertainment,Fazenda 03 BR,,missing
 6887739,Entertainment,Fazenda 07 BR,,missing
 6894921,Entertainment,Mediaset Italia,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/mediaset-italia.png,auto
-6919798,Entertainment,Hum Tv PK,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/hum-tv-pk.png,auto
-6937668,Entertainment,Globo Minas,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/globo-minas.png,auto
 6969316,Entertainment,Jordan TV,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/jordan-tv.png,auto
 6969348,Entertainment,MBC 1 AR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/mbc-1-ar.png,auto
 6969349,Entertainment,MBC 2,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/mbc-2.png,auto
 6969350,Entertainment,MBC 4,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/mbc-4.png,auto
 6975386,Entertainment,Dubai TV,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/dubai-tv.png,auto
 6975671,Entertainment,MBC Iraq,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/mbc-iraq.png,auto
-7017672,Entertainment,Globo RJ,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/globo-rj.png,auto
 7037169,Entertainment,IRIB TV 5 IR,,missing
-7055538,Entertainment,Amarin TH,,missing
 7170827,Entertainment,Saudi TV,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/saudi-tv.png,auto
 7309680,Entertainment,CBS East,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/cbs.png,auto
 7353471,Entertainment,Music Choice Rap 2000,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/music-choice-rap-2000-entertainment.png,set-manually
 7399391,Entertainment,Paramount+,,missing
 7462522,Entertainment,UNI Deportes US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/uni-deportes.png,auto
-7515357,Entertainment,MGM US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/mgm.png,auto
-7585296,Entertainment,TVES canal 10 SV,,missing
+7585296,Entertainment,TVES canal 10 SV,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/tves-canal-10-sv.png,auto
 7597456,Entertainment,Flix,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/flix.png,auto
 7597595,Entertainment,The Word Network US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/the-word-network.png,auto
 7597619,Entertainment,Unbeaten: 24/7 Global Sports,,missing
 7604110,Entertainment,EWTN Latin America,,missing
-7604196,Entertainment,Pureflix TV,,missing
+7604196,Entertainment,Pureflix TV,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/pureflix-tv.png,auto
+7749141,Entertainment,Crawley Town,,missing
+7749237,Entertainment,Oxford United,,missing
+7749242,Entertainment,Peterborough United,,missing
+7749258,Entertainment,Salford City,,missing
+7749308,Entertainment,Tranmere Rovers,,missing
+7749337,Entertainment,Walsall,,missing
 1761,UK,4seven,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/uk/4seven.png,auto
 1762,UK,5 USA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/uk/5.png,auto
 1763,UK,5SELECT,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/uk/5select.png,auto
@@ -2342,7 +2303,7 @@ channel_id,category,channel,logo,status
 684334,UK,ITV London,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/itv-london.png,auto
 684337,UK,ITV West,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/uk/itv-west-uk.png,set-manually
 684339,UK,KBS World KR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/kbs-world-kr.png,auto
-684340,UK,MBC KR,,missing
+684340,UK,MBC KR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/mbc-kr.png,unverified
 684344,UK,MTV Music UK,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/uk/mtv-music-uk.png,set-manually
 684353,UK,POP UK,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/uk/pop-uk.png,set-manually
 684361,UK,RTE 2 IE,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/uk/rte-2-ie-uk.png,set-manually
@@ -2383,22 +2344,22 @@ channel_id,category,channel,logo,status
 6691099,UK,TNT SportX 5 UK,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/uk/tnt-sportx-5-uk.png,set-manually
 6760320,UK,Crime Investigation,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/documentary/crime-investigation-documentary.png,set-manually
 6835639,UK,Now Rock,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/music/now-rock.png,auto
-6847013,UK,ITVBe,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/uk/itvbe.png,auto
 6847066,UK,W,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/uk/w.png,auto
 6853744,UK,MTV HITS,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/music/mtv-hits.png,auto
 6948041,UK,Nick Jr.Too UK,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/uk/nick-jr-too.png,auto
 6948047,UK,PBS America UK,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/documentary/pbs-america.png,auto
 6966273,UK,Red Bull TV UK,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/uk/red-bull-tv-uk.png,set-manually
-6998235,UK,ComedyXtra,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/uk/comedyxtra.png,auto
 7416536,UK,Drama UK,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/uk/drama.png,auto
 7416576,UK,Racing UK,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/uk/racing.png,auto
 7434545,UK,ITV Meridian Thamesvalley,,missing
 7434584,UK,Sky Crime,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/uk/sky-crime.png,auto
-7440994,UK,BBC One North West,,missing
+7440994,UK,BBC One North West,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/bbc-one-north-west.png,auto
 7441003,UK,Blaze UK,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/uk/blaze.png,auto
-7441086,UK,Talking Pictures TV,,missing
+7441086,UK,Talking Pictures TV,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/uk/talking-pictures-tv.png,auto
 7479725,UK,E! UK,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/e-us-local.png,set-manually
-7583300,UK,Colors,,missing
+7583300,UK,Colors,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/uk/colors.png,auto
+7653757,UK,TG4,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/tg4.png,auto
+7708649,UK,ComedyXtra,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/uk/comedyxtra.png,unverified
 1880,Africa,EbonyLife,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/africa/ebonylife.png,auto
 1883,Africa,Ghana,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/africa/ghana.png,auto
 1884,Africa,JimJam,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/africa/jimjam.png,auto
@@ -2443,7 +2404,6 @@ channel_id,category,channel,logo,status
 2547641,Africa,Africa Magic LGBO,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/africa/africa-magic-lgbo-africa.png,set-manually
 2547642,Africa,Africa Magic Showcase GH,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/africa/africa-magic-showcase-gh.png,auto
 3626065,Africa,Arise NG,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/africa/arise-ng.png,auto
-7609037,Africa,Africa News,,missing
 1891,Albania,ABC News,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/albania/abc-news.png,auto
 1894,Albania,Cufo TV,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/albania/cufo-tv.png,auto
 1897,Albania,EuroNews,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/albania/euronews-albania.png,set-manually
@@ -2484,11 +2444,8 @@ channel_id,category,channel,logo,status
 3573463,Arabic,beIN Sports 06 AR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/arabic/bein-sports-06-ar-arabic.png,set-manually
 3573497,Arabic,Sky News Arabia,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/arabic/sky-news-arabia-arabic.png,set-manually
 3645103,Arabic,beIN Sports 01 AR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/arabic/bein-sports-06-ar-arabic.png,set-manually
-4192522,Arabic,Geo News PK,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/arabic/geo-news-pk-arabic.png,set-manually
-5212445,Arabic,Spacetoon AR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/arabic/spacetoon-ar.png,auto
 5444556,Arabic,Rotana Music,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/music/rotana-music.png,auto
 5964563,Arabic,beIN Sports 04 AR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/arabic/bein-sports-06-ar-arabic.png,set-manually
-6575300,Arabic,Tapesh IR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/arabic/tapesh-ir.png,auto
 6853871,Arabic,BBC Persian IR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/arabic/bbc-persian-ir-arabic.png,set-manually
 6853878,Arabic,beIN Sports 08 AR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/arabic/bein-sports-06-ar-arabic.png,set-manually
 6853886,Arabic,IRIB TV 1 IR,,missing
@@ -2496,7 +2453,6 @@ channel_id,category,channel,logo,status
 6853889,Arabic,IRIB TV 4 IR,,missing
 6853902,Arabic,Medi 1 TV AR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/news/medi-1-tv-ar.png,auto
 6853913,Arabic,VOA Iran IR,,missing
-6923620,Arabic,Hum Tv PK,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/arabic/hum-tv-pk-arabic.png,set-manually
 6973097,Arabic,Al Sharqiya TV,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/news/sharqiya-tv.png,auto
 6973121,Arabic,Jordan TV,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/jordan-tv.png,auto
 6973122,Arabic,MBC 1 AR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/arabic/mbc-1-ar-arabic.png,set-manually
@@ -2511,9 +2467,15 @@ channel_id,category,channel,logo,status
 7041012,Arabic,IRIB TV 5 IR,,missing
 7174331,Arabic,Saudi TV,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/arabic/saudi-tv-arabic.png,set-manually
 7434690,Arabic,Dubai Racing AE,,missing
-7441168,Arabic,Al Mayadeen,,missing
 7486647,Arabic,IRIB TV 3 IR,,missing
 7596107,Arabic,Mbc Action,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/mbc-action.png,auto
+7653831,Arabic,Abu Dhabi TV,,missing
+7653867,Arabic,MBC 5 AR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/arabic/mbc-5-ar.png,auto
+7653869,Arabic,MBC Drama,,missing
+7653871,Arabic,MBC MASR 1,,missing
+7653872,Arabic,MBC MAX,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/arabic/mbc-max.png,auto
+7660514,Arabic,Al Mayadeen,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/arabic/mayadeen.png,auto
+7689933,Arabic,MBC 2,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/mbc-2.png,unverified
 1930,Australia,ABC Perth,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/australia/abc-perth.png,auto
 1935,Australia,Fox Sports News AU,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/fox-sports-news.png,auto
 1941,Australia,Sky News AU,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/australia/sky-news-australia.png,set-manually
@@ -2524,7 +2486,6 @@ channel_id,category,channel,logo,status
 684520,Australia,9Life Melbourne,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/australia/9life-melbourne.png,auto
 684521,Australia,ABC Melbourne,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/abc-melbourne.png,auto
 684522,Australia,ABC News Perth,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/news/abc-news-perth.png,auto
-684524,Australia,beIN Sports 2 AU,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/australia/bein-sports-2-australia.png,set-manually
 684530,Australia,Fox Sports 506 AU,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/fox-sports-506.png,auto
 684533,Australia,Melbourne ABC News,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/australia/melbourne-abc-news.png,auto
 2939046,Australia,Racing AU,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/australia/racing-australia.png,set-manually
@@ -2541,20 +2502,23 @@ channel_id,category,channel,logo,status
 6384147,Australia,9 Rush Melbourne,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/9-rush-melbourne.png,auto
 6979491,Australia,Fox Sports MORE,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/australia/fox-sports-more-australia.png,set-manually
 7332333,Australia,9 Life Perth,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/australia/9-life-perth.png,auto
-7385220,Australia,7Flix Melbourne,,missing
-7447210,Australia,7mate Melbourne,,missing
+7385220,Australia,7Flix Melbourne,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/7flix-melbourne.png,auto
+7447210,Australia,7mate Melbourne,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/7mate-melbourne.png,auto
 7473948,Australia,NSW - Sydney - SKY Racing 2,,missing
 7513689,Australia,NSW - Sydney - SKY Racing,,missing
-7545767,Australia,7TWO Sydney,,missing
+7545767,Australia,7TWO Sydney,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/7two-sydney.png,auto
+7726641,Australia,beIN Sports 2 AU,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/bein-sports-2.png,unverified
+7726642,Australia,beIN Sports 3 AU,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/france/bein-sports-3.png,unverified
 1945,Belgium,Plug RTL,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/belgium/plug-rtl.png,auto
 684546,Belgium,VITAYA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/vitaya.png,auto
 4609693,Belgium,TRL TVI,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/trl-tvi.png,auto
 5993727,Belgium,Club RTL,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/club-rtl.png,auto
 7268647,Belgium,VIJF,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/belgium/vijf.png,auto
 7621436,Belgium,VTM,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/vtm.png,auto
+7634842,Belgium,La Trois,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/la-trois.png,auto
+7684298,Belgium,La Une,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/la-une.png,auto
 1948,Brazil,Band News,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/brazil/band-news.png,auto
 1954,Brazil,Combate,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/brazil/combate.png,auto
-1958,Brazil,Discovery Kids,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/brazil/discovery-kids.png,auto
 1959,Brazil,Discovery Science,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/brazil/discovery-science-brazil.png,set-manually
 1961,Brazil,Discovery World,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/brazil/discovery-world.png,auto
 1971,Brazil,Globo News,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/brazil/globo-news.png,auto
@@ -2584,15 +2548,7 @@ channel_id,category,channel,logo,status
 5471538,Brazil,Record News,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/brazil/record-news-brazil.png,set-manually
 5524453,Brazil,Premiere 7 BR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/brazil/premiere-fc-brazil.png,set-manually
 5685555,Brazil,Fazenda 04 BR,,missing
-6371278,Brazil,Premiere 2,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/premiere-2.png,auto
-6371291,Brazil,Telecine Fun,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/brazil/telecine-fun.png,auto
-6378009,Brazil,A&E,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/a-e.png,auto
-6378022,Brazil,E!,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/brazil/e-brazil.png,set-manually
-6378048,Brazil,HBO Plus,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/brazil/hbo-plus.png,auto
-6378063,Brazil,RedeTV!,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/redetv.png,auto
-6378066,Brazil,Space,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/brazil/space.png,auto
 6410323,Brazil,Record TV,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/brazil/record-tv-brazil.png,set-manually
-6549058,Brazil,WooHoo,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/woohoo.png,auto
 6595700,Brazil,Fazenda 06 BR,,missing
 6626134,Brazil,Globo Nordeste,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/globo-nordeste.png,auto
 6847238,Brazil,Fazenda 08 BR,,missing
@@ -2600,9 +2556,6 @@ channel_id,category,channel,logo,status
 6892055,Brazil,Fazenda 01 BR,,missing
 6892057,Brazil,Fazenda 03 BR,,missing
 6892061,Brazil,Fazenda 07 BR,,missing
-6935930,Brazil,History,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/brazil/history-brazil.png,set-manually
-6941575,Brazil,Globo Minas,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/globo-minas.png,auto
-7021644,Brazil,Globo RJ,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/globo-rj.png,auto
 2025,Canada French,ADDIK TV FR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada-french/addik-tv.png,auto
 2026,Canada French,AMI-tele,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada-french/ami-tele.png,auto
 2027,Canada French,Artv FR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada-french/artv.png,auto
@@ -2618,7 +2571,6 @@ channel_id,category,channel,logo,status
 2045,Canada French,Moi et Cie Sur FR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada-french/moi-et-cie-sur.png,auto
 2047,Canada French,Prise 2 FR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada-french/prise-2.png,auto
 2048,Canada French,RDI,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada-french/rdi.png,auto
-2051,Canada French,RDS Info FR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada-french/rds-info.png,auto
 2053,Canada French,Super Ecran 1 FR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada-french/super-ecran-1.png,auto
 2056,Canada French,Super Ecran 4 FR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada-french/super-ecran-4.png,auto
 2057,Canada French,Tele Québec,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada-french/tele-qubec.png,auto
@@ -2629,9 +2581,6 @@ channel_id,category,channel,logo,status
 2069,Canada French,Zeste CA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada-french/zeste.png,auto
 175964,Canada French,ICI (CBVT) SAGUENAY Quebec,,missing
 684645,Canada French,ICI Montreal,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/ici-montreal.png,auto
-684666,Canada French,TVA Sports CA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/tva-sports.png,auto
-1871062,Canada French,RDS 2 FR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/rds-2.png,auto
-1871075,Canada French,V Quebec,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/v-quebec.png,auto
 2189832,Canada French,ICI Quebec,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada-french/ici-quebec.png,auto
 2416887,Canada French,LCN CA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/news/lcn.png,auto
 2932242,Canada French,Super Ecran 3 FR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada-french/super-ecran-3.png,auto
@@ -2668,15 +2617,12 @@ channel_id,category,channel,logo,status
 4666413,Caribbean,Telecafé CO,,missing
 4697413,Caribbean,TVJ,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/tvj.png,auto
 4697414,Caribbean,TVJ Sports,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/caribbean/tvj-sports-caribbean.png,set-manually
-5484794,Caribbean,TeleProgreso HN,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/teleprogreso-hn.png,auto
-6248426,Caribbean,CVM,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/cvm.png,auto
 6452593,Caribbean,Flow Sports,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/flow-sports.png,auto
 6472217,Caribbean,CCN TV6,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/ccn-tv6.png,auto
-6608727,Caribbean,HCH HON,,missing
-6665152,Caribbean,Digital 15 DO,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/caribbean/digital-15-do.png,auto
 6715718,Caribbean,Sky News,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/news/sky-news.png,auto
 7268763,Caribbean,CNC3,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/caribbean/cnc3.png,auto
 7275542,Caribbean,Channel 11 GT,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/caribbean/channel-11-gt.png,auto
+7738588,Caribbean,CVM,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/cvm.png,unverified
 2090,EX-USSR,Ajara TV GE,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/ex-ussr/ajara-tv-ge.png,auto
 2094,EX-USSR,GDS TV GE,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/ex-ussr/gds-tv-ge.png,auto
 2096,EX-USSR,Imedi TV GE,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/ex-ussr/imedi-tv-ge.png,auto
@@ -2779,7 +2725,6 @@ channel_id,category,channel,logo,status
 2241,EX-YU,Pink Sci-Fi Fantasy,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/ex-yu/pink-sci-fi-fantasy.png,auto
 2242,EX-YU,Pink Serije,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/ex-yu/pink-serije.png,auto
 2244,EX-YU,Pink Soap,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/ex-yu/pink-soap.png,auto
-2247,EX-YU,Pink Thriller,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/ex-yu/pink-thriller.png,auto
 2248,EX-YU,Pink Western,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/ex-yu/pink-western.png,auto
 2249,EX-YU,Pink World,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/ex-yu/pink-world.png,auto
 2250,EX-YU,Pink World Cinema,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/ex-yu/pink-world-cinema.png,auto
@@ -2807,7 +2752,6 @@ channel_id,category,channel,logo,status
 684892,EX-YU,Planet TV SI,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/ex-yu/planet-tv-si-ex-yu.png,set-manually
 684910,EX-YU,SLO 1,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/ex-yu/slo-1-ex-yu.png,set-manually
 684920,EX-YU,TV12 SE,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/tv12.png,auto
-2167309,EX-YU,AMC,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/amc.png,auto
 2958682,EX-YU,Filmbox Extra,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/ex-yu/filmbox-extra.png,auto
 3784699,EX-YU,Cinestar Fantasy,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/ex-yu/cinestar-fantasy.png,auto
 4666593,EX-YU,Pink Plus,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/ex-yu/pink-plus-ex-yu.png,set-manually
@@ -2836,10 +2780,9 @@ channel_id,category,channel,logo,status
 1527340,Filipino,VietFace TV (VFTV) VN,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/filipino/vietface-tv-vn.png,auto
 5471868,Filipino,TV5,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/filipino/tv5-filipino.png,set-manually
 5478253,Filipino,Hits Movies,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/filipino/hits-movies.png,auto
-7060308,Filipino,Amarin TH,,missing
 7571321,Filipino,ABS CBN News,,missing
-7571324,Filipino,Cinema One,,missing
-7571325,Filipino,Cinemo,,missing
+7571324,Filipino,Cinema One,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/russia/cinema.png,unverified
+7571325,Filipino,Cinemo,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/filipino/cinemo.png,auto
 7571332,Filipino,TFC,,missing
 2294,France,6Ter,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/france/6ter.png,auto
 2295,France,Action,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/france/action-france.png,set-manually
@@ -2892,22 +2835,28 @@ channel_id,category,channel,logo,status
 5199581,France,LCP,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/france/lcp-france.png,set-manually
 5413433,France,M6 Music,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/music/m6-music.png,auto
 5471935,France,RTS 1 CH,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/france/rts-1-france.png,set-manually
-6012625,France,RMC Sport 1 FR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/france/rmc-sport-1-france.png,set-manually
 6248672,France,Cine+ Emotion,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/france/cine-plus-emotion.png,auto
 6529936,France,beIN SPORTS MAX 5,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/france/bein-sports-max-5-france.png,set-manually
 6536521,France,CINE + CLUB,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/france/cine-club.png,auto
 6582371,France,OLPLAY FR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/olplay.png,auto
-6854310,France,Canal+ LIVE 1 HD,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/france/canal-plus-live-1.png,auto
 6854351,France,RMC Sport 2 FR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/france/rmc-sport-2-france.png,set-manually
 6929739,France,OCS Max,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/france/ocs-max.png,auto
 7281827,France,Real Madrid TV FR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/france/real-madrid-tv.png,auto
-7474320,France,Canal+ LIVE 3 HD,,missing
-7474321,France,Canal+ LIVE 4 HD,,missing
+7474321,France,Canal+ LIVE 4 HD,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/france/canal-plus-live-1.png,unverified
 7474325,France,Canal+ Sport FR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/france/canal-plus-sport.png,auto
 7493840,France,Canal + Foot,,missing
-7571360,France,Canal+ LIVE 6 HD,,missing
 7596542,France,TF1 Series Films,,missing
-7602885,France,Trace Sport Stars FR,,missing
+7635196,France,Canal+ LIVE 8 HD,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/france/canal-plus-live-1.png,unverified
+7647591,France,RMC Sport 1 FR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/rmc-sport-1.png,unverified
+7660968,France,OCS Choc,,missing
+7667682,France,Trace Sport Stars FR,,missing
+7684637,France,Canal+ LIVE 6 HD,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/france/canal-plus-live-1.png,unverified
+7690327,France,Canal+ LIVE 5 HD,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/france/canal-plus-live-1.png,unverified
+7714833,France,Canal+ LIVE 1 HD,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/france/canal-plus-live-1.png,unverified
+7714835,France,Canal+ LIVE 3 HD,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/france/canal-plus-live-1.png,unverified
+7744258,France,Canal+ LIVE 10 HD,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/france/canal-plus-live-1.png,unverified
+7754558,France,Canal+ LIVE 12 HD,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/france/canal-plus-live-1.png,unverified
+7754564,France,Canal+ LIVE 9 HD,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/france/canal-plus-live-1.png,unverified
 2331,Germany,13th Street,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/germany/13th-street.png,auto
 2332,Germany,3 Sat,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/3.png,auto
 2333,Germany,Animal Planet,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/animal-planet.png,auto
@@ -2934,7 +2883,6 @@ channel_id,category,channel,logo,status
 2366,Germany,n24 Doku,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/germany/n24-doku.png,auto
 2367,Germany,NatGeo,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/germany/natgeo.png,auto
 2369,Germany,NDR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/germany/ndr.png,auto
-2370,Germany,Nickelodeon,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/nickelodeon.png,auto
 2371,Germany,ORF 1,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/germany/orf-1.png,auto
 2373,Germany,Phoenix Info,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/germany/phoenix-info.png,auto
 2374,Germany,PRO 7 FUN,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/germany/pro-7-fun.png,auto
@@ -2999,16 +2947,20 @@ channel_id,category,channel,logo,status
 6854412,Germany,RTL Crime DE,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/germany/rtl-crime.png,auto
 6854414,Germany,RTL Crime DE,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/germany/rtl-crime.png,auto
 6854428,Germany,Sky Cinema Thriller,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/germany/sky-cinema-thriller-germany.png,set-manually
-7164351,Germany,National Geographic Wild,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/germany/national-geographic-wild-germany.png,set-manually
 7414556,Germany,Drama UK,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/uk/drama.png,auto
-7454417,Germany,My Sport 5,,missing
+7454417,Germany,My Sport 5,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/sport-5.png,unverified
 7536727,Germany,AXN White,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/germany/axn-white.png,auto
 7551513,Germany,Sky Syfy,,missing
 7548771,Germany,Sky Syfy,,missing
-7602973,Germany,Sportdigital DE,,missing
-7616295,Germany,My Sport 1,,missing
+7602973,Germany,Sportdigital DE,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/germany/sportdigital.png,auto
 7621915,Germany,SRF Info,,missing
-7628514,Germany,Kabel Eins Classic,,missing
+7635271,Germany,My Sport 3,,missing
+7647678,Germany,Sky Select 7,,missing
+7654394,Germany,SRF 1,,missing
+7673470,Germany,Kabel Eins Classic,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/germany/kabel-eins-classic.png,auto
+7684715,Germany,My Sport 1,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/germany/sport1.png,unverified
+7709015,Germany,ComedyXtra,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/uk/comedyxtra.png,unverified
+7720378,Germany,National Geographic Wild,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/ex-yu/national-geographic-wild.png,unverified
 2426,Greece,Alpha,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/greece/alpha.png,auto
 2427,Greece,Ant 1,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/greece/ant-1.png,auto
 2428,Greece,Antenna,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/greece/antenna.png,auto
@@ -3038,19 +2990,15 @@ channel_id,category,channel,logo,status
 4874617,Greece,Nova Sports 3 GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/nova-sports-3.png,auto
 4874621,Greece,NovaSports News GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/novasports-news.png,auto
 5182815,Greece,ERT World,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/ert-world.png,auto
-5206608,Greece,COSMOTE SPORT 9 GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/greece/cosmote-sport-9-greece.png,set-manually
 5400127,Greece,Action,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/greece/action-greece.png,set-manually
 5485261,Greece,Mega Cosmos,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/greece/mega-cosmos-greece.png,set-manually
 5721664,Greece,COSMOTE SPORT 4 GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/greece/cosmote-sport-4-greece.png,set-manually
 5905910,Greece,Disney Channel GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/greece/disney-channel-greece.png,set-manually
 6113760,Greece,NovaSports Start GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/greece/novasports-start-greece.png,set-manually
 6182403,Greece,Cosmote Sports Highlights GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/greece/cosmote-sports-highlights-greece.png,set-manually
-6517824,Greece,Nova Cinema 2 GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/greece/nova-cinema-2.png,auto
 6709113,Greece,Rik,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/greece/rik-greece.png,set-manually
 6854479,Greece,DE| FrankenPlus,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/greece/frankenplus.png,auto
-6871951,Greece,COSMOTE SPORT 7 GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/cosmote-sport-7.png,auto
 6878937,Greece,Nova Sports Premier League GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/nova-sports-premier-league.png,auto
-6878939,Greece,NovaSports Prime GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/novasports-prime.png,auto
 6885932,Greece,Nova Sports 6 GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/nova-sports-6.png,auto
 7041618,Greece,Nova Cinema 4 GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/greece/nova-cinema-4.png,auto
 7105907,Greece,EuroSport 2 GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/greece/eurosport-2-greece.png,set-manually
@@ -3067,17 +3015,10 @@ channel_id,category,channel,logo,status
 685178,India,NTV & At Bangla BD,,missing
 685180,India,Punjabi Jus one,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/india/punjabi-jus-one.png,auto
 685183,India,Sony Ten 2,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/india/sony-ten-2-india.png,set-manually
-4193226,India,Star Sport Select 2,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/india/star-sport-select-2-india.png,set-manually
 5320553,India,Punjabi PTC,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/india/punjabi-ptc-india.png,set-manually
 5801952,India,Kairali TV,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/kairali-tv.png,auto
-5884941,India,Sony Ten 1,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/india/sony-ten-1-india.png,set-manually
-5884943,India,Sony Ten 3,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/india/sony-ten-3-india.png,set-manually
-5884950,India,Star Suvarna Kannada IN,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/india/star-suvarna-kannada-in.png,auto
 6378597,India,Zee Cinema,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/india/zee-cinema.png,auto
-6549571,India,Star Sports 1,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/india/star-sports-1-india.png,set-manually
-6842000,India,Star Sport Select 1,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/india/star-sport-select-1-india.png,set-manually
 7269217,India,NDTV 24x7,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/india/ndtv-24x7.png,auto
-7461283,India,Ekushey Television (ETV) BD,,missing
 2458,Israel,Baby TV,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/israel/baby-tv-israel.png,set-manually
 2459,Israel,Channel 11 Kan,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/israel/channel-11-kan.png,auto
 2461,Israel,Channel 12 Keset,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/israel/channel-12-keset.png,auto
@@ -3099,7 +3040,7 @@ channel_id,category,channel,logo,status
 44047,Israel,i24,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/israel/i24.png,auto
 176410,Israel,Viva Premium,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/israel/viva-premium.png,auto
 214006,Israel,Channel 14,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/israel/channel-14.png,auto
-685197,Israel,Channel 11 Kan Subs,,missing
+685197,Israel,Channel 11 Kan Subs,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/israel/channel-11-kan.png,unverified
 685204,Israel,Food Channel,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/israel/food-channel.png,auto
 685205,Israel,Good Life,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/israel/good-life.png,auto
 685208,Israel,Home Plus,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/israel/home-plus.png,auto
@@ -3168,10 +3109,10 @@ channel_id,category,channel,logo,status
 6536834,Italy,Super!,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/italy/super.png,auto
 6899564,Italy,Mediaset Italia,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/italy/mediaset-italia-italy.png,set-manually
 7118696,Italy,Sky Sport Collection,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/sky-sport-collection.png,auto
-7144533,Italy,Discovery IT,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/documentary/discovery.png,auto
-7339502,Italy,Sky Sport Uno,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/italy/sky-sport-uno.png,auto
-7474616,Italy,Primafila 04,,missing
-7622083,Italy,Primafila 08,,missing
+7474616,Italy,Primafila 04,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/italy/primafila-03.png,unverified
+7622083,Italy,Primafila 08,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/italy/primafila-03.png,unverified
+7647877,Italy,Sky Sport Football IT,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/sky-sports-football.png,unverified
+7733378,Italy,Sky Sport Uno,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/italy/sky-sport-uno.png,unverified
 2541,Kids,Boomerang US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/kids/boomerang-kids.png,set-manually
 2542,Kids,Cartoon Network (East) US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/italy/cartoon-network-italy.png,set-manually
 2543,Kids,Cartoon Network UK,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/italy/cartoon-network-italy.png,set-manually
@@ -3207,16 +3148,12 @@ channel_id,category,channel,logo,status
 4128486,Kids,Bolajon UZ,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/ex-ussr/bolajon-uz.png,auto
 4128589,Kids,Детский телеканал Мультимания,,missing
 4647319,Kids,Tele Toon CA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/kids/tele-toon-kids.png,set-manually
-4782341,Kids,Hayatovci WA US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/hayatovci-wa.png,auto
 4795875,Kids,Disney Jr,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/disney-jr.png,auto
 4821713,Kids,Baby TV GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/kids/baby-tv-kids.png,set-manually
 5081676,Kids,Boomerang BR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/boomerang-us.png,set-manually
 5193035,Kids,Canal Panda,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/kids/canal-panda.png,auto
-5193123,Kids,TRT COCUK HD HAM,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/kids/trt-cocuk-ham.png,auto
-5199897,Kids,Boomerang NL,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/boomerang-us.png,set-manually
 5199972,Kids,NIKI Kids HD UA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/kids/niki-kids-ua-kids.png,set-manually
 5199999,Kids,Пиксель UA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/ex-ussr/ua-ex-ussr-3.png,set-manually
-5213323,Kids,Spacetoon AR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/kids/spacetoon-ar-kids.png,set-manually
 5380572,Kids,Nick Toons UK,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/nicktoons.png,auto
 5821573,Kids,Детский мир,,missing
 5906110,Kids,Disney Channel GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/disney-channel.png,auto
@@ -3233,12 +3170,9 @@ channel_id,category,channel,logo,status
 6948989,Kids,Nick Jr.Too UK,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/kids/nick-jr-too-kids.png,set-manually
 6973922,Kids,MBC 3 AR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/kids/mbc-3-ar-kids.png,set-manually
 7321295,Kids,Nickelodeon,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/kids/nickelodeon-kids.png,set-manually
-7352497,Kids,SIC K,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/kids/sic-k.png,auto
-7577601,Kids,Nickelodeon CA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/music/nickelodeon-music.png,set-manually
-7584246,Kids,Disney Junior CA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/kids/disney-junior.png,auto
-7584247,Kids,Disney Junior GR,,missing
+7584247,Kids,Disney Junior GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/kids/disney-junior.png,unverified
 7603185,Kids,Cartoon Network (West) US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/kids/cartoon-network-kids.png,set-manually
-7609920,Kids,Nickelodeon,,missing
+7609920,Kids,Nickelodeon,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/nickelodeon.png,unverified
 2569,Latino,3ABN Latino,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/latino/3abn.png,auto
 2579,Latino,Azteca 7 MX,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/latino/azteca-7.png,auto
 2580,Latino,Azteca Uno MX,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/latino/azteca-uno.png,auto
@@ -3246,7 +3180,6 @@ channel_id,category,channel,logo,status
 2583,Latino,BBC World CO,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/latino/bbc-world-co.png,auto
 2584,Latino,beIN Sport en Espanol,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/latino/bein-sport-en-espanol.png,auto
 2587,Latino,Big Brother Sala,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/latino/big-brother-sala.png,auto
-2590,Latino,Canal 2 SV,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/latino/canal-2-sv.png,auto
 2597,Latino,Canal Once,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/latino/canal-once.png,auto
 2600,Latino,Canal Tele El SV,,missing
 2601,Latino,Caracol CO,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/latino/caracol-co.png,auto
@@ -3379,10 +3312,7 @@ channel_id,category,channel,logo,status
 5485602,Latino,FOX Sports 3 MX,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/latino/fox-sports-3.png,auto
 5539236,Latino,Studio Universal CO,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/latino/studio-universal-co.png,auto
 5546176,Latino,Nickelodeon CO,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/latino/nickelodeon-co.png,auto
-5906329,Latino,Win Sports Plus,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/latino/win-sports-plus.png,auto
-5913113,Latino,Az Mundo CO,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/latino/az-mundo-co.png,auto
 5913129,Latino,Canal 11 HN,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/latino/canal-11-hn.png,auto
-5913180,Latino,FOX Sports 2 CO,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/latino/fox-sports-2-co.png,auto
 5913205,Latino,Teleamazonas EC,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/latino/teleamazonas-ec.png,auto
 6372105,Latino,MTV AR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/latino/mtv-ar.png,auto
 6372125,Latino,Telemundo (KNSO) Fresno CA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/latino/telemundo-fresno.png,auto
@@ -3396,27 +3326,21 @@ channel_id,category,channel,logo,status
 6653071,Latino,Discovery Kids MX,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/latino/discovery-kids-latino.png,set-manually
 6848138,Latino,Univision Tlnovelas,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/univision-tlnovelas.png,auto
 7029219,Latino,Chilevision CL,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/latino/chilevision-cl.png,auto
-7151468,Latino,Canal 4 SV,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/latino/canal-4-sv.png,auto
 7151473,Latino,Canal Megavision 19 SV,,missing
-7151475,Latino,Canal Orbe 21 AR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/latino/canal-orbe-21-ar.png,auto
 7269578,Latino,UNI Puerto Rico,,missing
 7276265,Latino,Channel 11 GT,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/latino/channel-11-gt-latino.png,set-manually
-7372397,Latino,Channel 7 CR,,missing
-7379233,Latino,A&E MX,,missing
+7372397,Latino,Channel 7 CR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/latino/channel-7-cr.png,auto
+7379233,Latino,A&E MX,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/a-e.png,unverified
 7379281,Latino,Cinemax MX,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/latino/cinemax-latino.png,set-manually
-7379283,Latino,Comedy Central MX,,missing
-7379286,Latino,Discovery Channel MX,,missing
+7379283,Latino,Comedy Central MX,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/netherlands/comedy-central.png,unverified
+7379286,Latino,Discovery Channel MX,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada/discovery-channel.png,unverified
 7379308,Latino,FX MX,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/latino/fx-latino.png,set-manually
-7379359,Latino,TNT Sports AR,,missing
-7391866,Latino,ESPN Premium AR,,missing
+7379359,Latino,TNT Sports AR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/latino/tnt-sports-ar.png,auto
+7391866,Latino,ESPN Premium AR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/latino/espn-premium-ar.png,auto
 7398601,Latino,AXN MX,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/latino/axn-latino.png,set-manually
-7435620,Latino,ESPN 1 MX,,missing
-7474781,Latino,Canal 12 SV,,missing
-7577712,Latino,FOX Sports CO,,missing
+7435620,Latino,ESPN 1 MX,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/espn.png,unverified
 7577728,Latino,Nueve MX,,missing
-7591048,Latino,El Trece AR,,missing
-7603301,Latino,Bolivision BO,,missing
-7628915,Latino,Caracol HD2 CO,,missing
+7720756,Latino,Canal 13 CL,,missing
 2749,Macedonia,Kanal 5,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/macedonia/kanal-5-macedonia.png,set-manually
 2751,Macedonia,Sky Folk,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/macedonia/sky-folk.png,auto
 2753,Macedonia,Telma,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/macedonia/telma.png,auto
@@ -3445,7 +3369,6 @@ channel_id,category,channel,logo,status
 2788,Netherlands,Ziggo Sport Select,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/netherlands/ziggo-sport-select.png,auto
 2789,Netherlands,Ziggo Sport Voetbal,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/netherlands/ziggo-sport-voetbal.png,auto
 686032,Netherlands,BBC First,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/netherlands/bbc-first-netherlands.png,set-manually
-5200274,Netherlands,Boomerang NL,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/uk/boomerang.png,auto
 5200276,Netherlands,Discovery Channel,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada/discovery-channel.png,auto
 5200289,Netherlands,NET 5,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/netherlands/net-5.png,auto
 5200296,Netherlands,RTL 8,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/rtl-8.png,auto
@@ -3454,7 +3377,7 @@ channel_id,category,channel,logo,status
 6188972,Netherlands,Spike,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/netherlands/spike-netherlands.png,set-manually
 6974272,Netherlands,Shorts TV,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/netherlands/shorts-tv.png,auto
 7321626,Netherlands,Nickelodeon,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/nickelodeon.png,auto
-7565412,Netherlands,SBS 9,,missing
+7565412,Netherlands,SBS 9,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/netherlands/sbs-9.png,auto
 2790,Nordic,6 eren DK,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/nordic/6-eren.png,auto
 2792,Nordic,C More Fotbol,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/nordic/c-more-fotbol.png,auto
 2796,Nordic,Discovery Channel DK,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/nordic/discovery-channel-nordic.png,set-manually
@@ -3573,27 +3496,19 @@ channel_id,category,channel,logo,status
 686199,Portuguese,Tvi Internacional,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/tvi-internacional.png,auto
 5193515,Portuguese,Azores TV by VITEC,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/portuguese/azores-tv-by-vitec.png,auto
 5193516,Portuguese,Benfica TV PT,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/portuguese/benfica-tv-portuguese.png,set-manually
-5193517,Portuguese,Bola TV,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/portuguese/bola-tv-portuguese.png,set-manually
 5193520,Portuguese,Canal Panda,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/portuguese/canal-panda-portuguese.png,set-manually
 5193525,Portuguese,Eleven Sports 3 PT,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/portuguese/eleven-sports-3-portuguese.png,set-manually
-5193558,Portuguese,TVI 24 PT,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/news/tvi-24.png,auto
 5360592,Portuguese,RTP International,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/rtp-international.png,auto
 6096893,Portuguese,RTP Acores,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/rtp-acores.png,auto
-7229575,Portuguese,Cooking Channel CA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/portuguese/cooking-channel-portuguese.png,set-manually
-7256069,Portuguese,DIY Network CA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/music/diy-network.png,auto
 7269684,Portuguese,VIJF,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/belgium/vijf.png,auto
-7333614,Portuguese,TVCine 2 PT,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/portuguese/tvcine-2.png,auto
 7333309,Portuguese,9 Life Perth,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/australia/9-life-perth.png,auto
 7339790,Portuguese,El Entertaiment RO,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/portuguese/el-entertaiment.png,auto
-7352939,Portuguese,E!,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/portuguese/e-portuguese.png,set-manually
-7352948,Portuguese,FOX Movies,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/ex-yu/fox-movies.png,auto
-7352961,Portuguese,SIC K,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/kids/sic-k.png,auto
-7352686,Portuguese,E!,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/portuguese/e-portuguese.png,set-manually
-7359577,Portuguese,Travel Channel,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/travel-channel.png,auto
 7379490,Portuguese,Драйв,,missing
-7398813,Portuguese,Nova Life GR,,missing
-7423458,Portuguese,HOLA TV CO,,missing
-7584471,Portuguese,Bravo,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/music/bravo-music.png,set-manually
+7398813,Portuguese,Nova Life GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/portuguese/nova-life.png,auto
+7423458,Portuguese,HOLA TV CO,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/portuguese/hola-tv-co.png,auto
+7641555,Portuguese,Travel Channel,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/travel-channel.png,unverified
+7720891,Portuguese,Cooking Channel CA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/cooking-channel.png,unverified
+7727602,Portuguese,DIY Network CA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/music/diy-network.png,unverified
 2912,Romania,Alfa Omega,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/romania/alfa-omega.png,auto
 2913,Romania,Antena 1,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/romania/antena-1.png,auto
 2914,Romania,Antena 3,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/romania/antena-3.png,auto
@@ -3685,8 +3600,10 @@ channel_id,category,channel,logo,status
 7340108,Romania,El Entertaiment RO,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/portuguese/e-portuguese.png,set-manually
 7340130,Romania,Kanal D 2 RO,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/kanal-d-2.png,auto
 7533798,Romania,B1 RO,,missing
-7597391,Romania,Acasa RO,,missing
-7629372,Romania,Etno RO,,missing
+7597391,Romania,Acasa RO,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada-french/casa.png,unverified
+7629372,Romania,Etno RO,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/romania/etno.png,auto
+7661882,Romania,FilmBox Premium,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/romania/filmbox-premium.png,auto
+7721254,Romania,Paramount Channel,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/latino/paramount-channel-co.png,unverified
 2992,Russia,360°,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/russia/360.png,auto
 2994,Russia,5канал,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/russia/5-russia.png,set-manually
 2997,Russia,Amedia Premium,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/russia/amedia-premium.png,auto
@@ -3839,11 +3756,14 @@ channel_id,category,channel,logo,status
 7379851,Russia,Драйв,,missing
 7432202,Russia,Sky Crime,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/uk/sky-crime.png,auto
 7438592,Russia,Blaze UK,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/uk/blaze.png,auto
-7555153,Russia,Poljoprivredna TV HR,,missing
-7555192,Russia,Культура,,missing
-7559179,Russia,Культура,,missing
+7555153,Russia,Poljoprivredna TV HR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/russia/poljoprivredna-tv-hr.png,auto
 7574195,Russia,Animal Planet,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/music/animal-planet-music.png,set-manually
-7606586,Russia,History Channel GR,,missing
+7651304,Russia,Kunskapskanalen SE,,missing
+7687376,Russia,History Channel GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/history-channel.png,unverified
+7693128,Russia,Культура,,missing
+7697068,Russia,Культура,,missing
+7717401,Russia,National Geographic Wild,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/ex-yu/national-geographic-wild.png,unverified
+7735874,Russia,Discovery Velocity CA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/documentary/discovery-velocity.png,unverified
 3119,Spain,#Vamos,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/spain/vamos.png,auto
 3120,Spain,24 Horas,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/spain/24-horas.png,auto
 3121,Spain,Antena 3,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/spain/antena-3-spain.png,set-manually
@@ -3904,54 +3824,63 @@ channel_id,category,channel,logo,status
 7280228,Spain,Real Madrid TV FR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/spain/real-madrid-tv-spain.png,set-manually
 7319092,Spain,AT&T Sportsnet Rocky Mountains,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/spain/at-t-sportsnet-rocky-mountains.png,auto
 7319242,Spain,Longhorn Network US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/spain/longhorn-network.png,auto
-7337643,Spain,Sky Sport Uno,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/spain/sky-sport-uno-spain.png,set-manually
 7346930,Spain,Zjarr TV,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/albania/zjarr-tv.png,auto
 7359848,Spain,Alert Channel GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/spain/alert-channel.png,auto
-7370226,Spain,Eurosport 2 UK,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/spain/eurosport-2-spain.png,set-manually
 7373380,Spain,A24 AR,,missing
 7373415,Spain,C5N AR,,missing
 7373478,Spain,La NACION AR,,missing
 7415551,Spain,Racing UK,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/uk/racing.png,auto
-7421072,Spain,COSMOTE SPORT 2 GR,,missing
-7433394,Spain,Dubai Racing AE,,missing
-7433409,Spain,ESPN 1 MX,,missing
-7436354,Spain,Al Mayadeen,,missing
-7439871,Spain,COSMOTE SPORT 1 GR,,missing
-7452719,Spain,My Sport 5,,missing
+7421072,Spain,COSMOTE SPORT 2 GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/cosmote-sport-4.png,unverified
+7433394,Spain,Dubai Racing AE,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/spain/dubai-racing-ae.png,auto
+7433409,Spain,ESPN 1 MX,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/espn.png,unverified
+7452719,Spain,My Sport 5,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/sport-5.png,unverified
 7466390,Spain,UNI Deportes US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/uni-deportes.png,auto
 7472559,Spain,Canal+ Sport FR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/france/canal-plus-sport.png,auto
 7472724,Spain,NSW - Sydney - SKY Racing 2,,missing
-7481936,Spain,Spectrum News 1 Cincinnati US,,missing
+7481936,Spain,Spectrum News 1 Cincinnati US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/spectrum-news-1-cincinnati.png,auto
 7481940,Spain,Spectrum News 1 Toledo US,,missing
 7492078,Spain,Canal + Foot,,missing
-7498859,Spain,DAZN F1 ES,,missing
-7501758,Spain,DAZN F1 ES,,missing
-7505719,Spain,Nova Sports 5 GR,,missing
+7505719,Spain,Nova Sports 5 GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/nova-sports-2.png,unverified
 7512470,Spain,NSW - Sydney - SKY Racing,,missing
-7512636,Spain,Viasat Golf DK,,missing
-7519211,Spain,Nova Sports 1 GR,,missing
-7521990,Spain,Movistar Accion,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/spain/movistar-accion.png,auto
+7512636,Spain,Viasat Golf DK,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/spain/viasat-golf.png,auto
+7519211,Spain,Nova Sports 1 GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/nova-sports-2.png,unverified
 7527530,Spain,B1 RO,,missing
-7531153,Spain,COSMOTE SPORT 5 GR,,missing
+7531153,Spain,COSMOTE SPORT 5 GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/cosmote-sport-4.png,unverified
 7540554,Spain,AXN White,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/germany/axn-white.png,auto
-7565866,Spain,Movistar DCine,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/spain/movistar-dcine.png,auto
 7566125,Spain,ABS CBN News,,missing
 7597662,Spain,Bay News 9,,missing
-7597795,Spain,Spectrum News 1 Columbus US,,missing
-7597816,Spain,"WHDH Boston, MA",,missing
-7601117,Spain,Channel 38 WSBK Boston US,,missing
+7597795,Spain,Spectrum News 1 Columbus US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/spectrum-news-1-cincinnati.png,set-manually
+7597816,Spain,"WHDH Boston, MA",https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/whdh-boston-ma.png,auto
+7601117,Spain,Channel 38 WSBK Boston US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/channel-38-wsbk-boston.png,auto
 7601353,Spain,Spectrum SportsNet LA Lakers,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/spain/spectrum-sportsnet-la-lakers.png,auto
 7601372,Spain,Sportdigital DE,,missing
-7601410,Spain,Trace Sport Stars FR,,missing
 7601417,Spain,TUDN US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/spain/tudn-spain.png,set-manually
 7601438,Spain,Unbeaten: 24/7 Global Sports,,missing
-7604304,Spain,Africa News,,missing
-7607930,Spain,NBC Sports Philadelphia+ US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/spain/nbc-sports-philadelphia-plus.png,auto
-7614607,Spain,My Sport 1,,missing
 7616707,Spain,SRF Info,,missing
-7622968,Spain,Movistar Estrenos,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/spain/movistar-estrenos.png,auto
 7626707,Spain,Blue Sport 1 CH,,missing
-558956,Multi-Sport Event Streaming (Events),Snowball Derby at Five Flags @ Dec 3 10:30 AM :Flo Racing  02,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/multi-sport-event-streaming-events/snowball-derby-at-five-flags-dec-3-10-30-am-flo-racing-02.jpg,auto
+7633517,Spain,EuroSport 1 GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/eurosport-1.png,unverified
+7633592,Spain,My Sport 3,,missing
+7633618,Spain,Nova Sports 4 GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/nova-sports-2.png,unverified
+7646021,Spain,RMC Sport 1 FR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/rmc-sport-1.png,unverified
+7646048,Spain,Sky Sport Football IT,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/sky-sports-football.png,unverified
+7655442,Spain,Movistar Accion,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/spain/movistar-accion.png,unverified
+7655445,Spain,Movistar Estrenos,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/spain/movistar-estrenos.png,unverified
+7655707,Spain,Al Mayadeen,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/arabic/mayadeen.png,auto
+7666214,Spain,Trace Sport Stars FR,,missing
+7683039,Spain,My Sport 1,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/germany/sport1.png,unverified
+7700833,Spain,COSMOTE SPORT 7 GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/cosmote-sport-7.png,unverified
+7709713,Spain,FOX News,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/fox-news.png,unverified
+7718595,Spain,DAZN F1 ES,,missing
+7721447,Spain,DAZN F1 ES,,missing
+7725247,Spain,beIN Sports 2 AU,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/bein-sports-2.png,unverified
+7725249,Spain,beIN Sports 3 AU,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/france/bein-sports-3.png,unverified
+7725283,Spain,COSMOTE SPORT 1 GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/cosmote-sport-4.png,unverified
+7725289,Spain,COSMOTE SPORT 9 GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/cosmote-sport-9.png,unverified
+7731557,Spain,Sky Sport Uno,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/italy/sky-sport-uno.png,unverified
+7742697,Spain,NBC Sports Philadelphia+ US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/spain/nbc-sports-philadelphia-plus.png,unverified
+7742715,Spain,NovaSports Prime GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/novasports-prime.png,unverified
+7752857,Spain,COSMOTE SPORT 6 GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/cosmote-sport-4.png,unverified
+558956,Multi-Sport Event Streaming (Events),UK (MAX 047) |  (2098-12-31 13:00:03),,missing
 2270219,Multi-Sport Event Streaming (Events),FLSP 0727,,missing
 2270238,Multi-Sport Event Streaming (Events),FLSP 0746,,missing
 2270239,Multi-Sport Event Streaming (Events),FLSP 0747,,missing
@@ -4387,7 +4316,7 @@ channel_id,category,channel,logo,status
 2270675,Regional & Local Sports Networks (Events),DISNEY 098,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/regional-and-local-sports-networks-events/disney-098.png,auto
 2270676,Regional & Local Sports Networks (Events),DISNEY 099,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/regional-and-local-sports-networks-events/disney-099.png,auto
 2270677,Regional & Local Sports Networks (Events),DISNEY 100,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/regional-and-local-sports-networks-events/disney-100.png,auto
-2270678,Regional & Local Sports Networks (Events),DYN Sport 1 DE,,missing
+2270678,Regional & Local Sports Networks (Events),DYN Sport 1 DE,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/regional-and-local-sports-networks-events/dyn-sport-10.png,unverified
 2270679,Regional & Local Sports Networks (Events),DYN Sport 10 DE,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/regional-and-local-sports-networks-events/dyn-sport-10.png,auto
 2270680,Regional & Local Sports Networks (Events),DYN Sport 11 DE,,missing
 2270681,Regional & Local Sports Networks (Events),DYN Sport 12 DE,,missing
@@ -4410,13 +4339,28 @@ channel_id,category,channel,logo,status
 2270698,Regional & Local Sports Networks (Events),Sky Sport 10 DE,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/regional-and-local-sports-networks-events/sky-sport-10.png,auto
 2270699,Regional & Local Sports Networks (Events),Sky Sport 11 DE,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/regional-and-local-sports-networks-events/sky-sport-11.png,auto
 2270700,Regional & Local Sports Networks (Events),Sky Sport 9 DE,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/regional-and-local-sports-networks-events/sky-sport-9.png,auto
-7601585,Regional & Local Sports Networks (Events),DE: Sky Sport 2 HD2 (ONLY ON MATCHDAY),,missing
-7615037,Regional & Local Sports Networks (Events),MAX | UK Championship | Quarter_Final: Chang Bingyu _ Mark Williams,,missing
-7615038,Regional & Local Sports Networks (Events),MAX | UK Championship | Quarter_Final: Judd Trump _ Ronnie O`Sullivan,,missing
-7620520,Regional & Local Sports Networks (Events),DE: Sky Sport 4 HD2 (ONLY ON MATCHDAY),,missing
-7620597,Regional & Local Sports Networks (Events),MAX | International League T20: Desert Vipers _ Sharjah Warriorz,,missing
-7620601,Regional & Local Sports Networks (Events),MAX | World Cup | Day 1: Wisla | Women`s HS 134,,missing
-7627266,Regional & Local Sports Networks (Events),MAX | World Cup | Heat 2: Innsbruck | Team,,missing
+7633930,Regional & Local Sports Networks (Events),DE: Sky Sport 3 HD2 (ONLY ON MATCHDAY),https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/regional-and-local-sports-networks-events/sky-sport-3-hd2.png,auto
+7672138,Regional & Local Sports Networks (Events),DE: Sky Sport 1 HD2 (ONLY ON MATCHDAY),https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/germany/sky-sport-1.png,unverified
+7677860,Regional & Local Sports Networks (Events),DE: Sky Sport 2 HD2 (ONLY ON MATCHDAY),https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/germany/sky-sport-2.png,unverified
+7731886,Regional & Local Sports Networks (Events),HSBC Rugby SVNS Cape Town: Day 1 _ Pool Play,,missing
+7737653,Regional & Local Sports Networks (Events),MAX | Winter Sports: Multiview,,missing
+7748641,Regional & Local Sports Networks (Events),CBC | ISU Speed Skating World Cup: DAY 2 _ Heerenveen,,missing
+7748657,Regional & Local Sports Networks (Events),DE: Sky Sport 5 HD2 (ONLY ON MATCHDAY),https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/regional-and-local-sports-networks-events/sky-sport-5-hd2.png,auto
+7748738,Regional & Local Sports Networks (Events),MAX | UK Championship | Semi_Final: Chang Bingyu _ Judd Trump,,missing
+7753292,Regional & Local Sports Networks (Events),CBC | ISU Speed Skating Junior World Cup: DAY 1 _ Quebec City,,missing
+7753385,Regional & Local Sports Networks (Events),Formula 1 Driver Tracker _ Abu Dhabi Grand Prix Qualifying,,missing
+7753386,Regional & Local Sports Networks (Events),Formula 1 Mixed On_Board Camera _ Abu Dhabi Grand Prix Qualifying,,missing
+7753387,Regional & Local Sports Networks (Events),Formula 1 On_Board Camera: Kimi Antonelli _ Abu Dhabi Grand Prix Qualifying,,missing
+7753388,Regional & Local Sports Networks (Events),Formula 1 On_Board Camera: Lance Stroll _ Abu Dhabi Grand Prix Qualifying,,missing
+7753389,Regional & Local Sports Networks (Events),Formula 1 On_Board Camera: Max Verstappen _ Abu Dhabi Grand Prix Qualifying,,missing
+7753390,Regional & Local Sports Networks (Events),Formula 1 Pit Lane _ Abu Dhabi Grand Prix Qualifying,,missing
+7753391,Regional & Local Sports Networks (Events),Formula 1 Timing Channel _ Abu Dhabi Grand Prix Qualifying,,missing
+7753393,Regional & Local Sports Networks (Events),MAX | Gallagher PREM | Round 6: Gloucester Rugby _ Newcastle Red Bulls,,missing
+7753394,Regional & Local Sports Networks (Events),MAX | Gallagher PREM | Round 6: Multiview,,missing
+7753395,Regional & Local Sports Networks (Events),MAX | International League T20: Abu Dhabi Knight Riders _ Gulf Giants,,missing
+7753396,Regional & Local Sports Networks (Events),MAX | Premier League: Chelsea _ Liverpool | Xtra Time,,missing
+7753399,Regional & Local Sports Networks (Events),MAX | World Cup | Day 1: Wisla | Men`s HS 134,,missing
+7753400,Regional & Local Sports Networks (Events),MAX | World Cup: Trondheim | Men`s HS 102,,missing
 684713,Comedy,Movistar Comedia,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/spain/movistar-comedia.png,auto
 684714,Comedy,Paramount Comedy,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/comedy/paramount-comedy-comedy.png,set-manually
 2189887,Comedy,Comedy Central US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/netherlands/comedy-central.png,auto
@@ -4424,7 +4368,6 @@ channel_id,category,channel,logo,status
 5478037,Comedy,Sky Comedy,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/comedy/sky-comedy-comedy.png,set-manually
 5820884,Comedy,ViP Comedy,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/russia/vip-comedy.png,auto
 6371383,Comedy,HBO Comedy (West),https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/comedy/hbo-comedy-comedy.png,set-manually
-6998627,Comedy,ComedyXtra,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/uk/comedyxtra.png,auto
 685599,Lifestyle,9 Life Sydney,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/australia/9-life-sydney.png,auto
 685600,Lifestyle,9Life Melbourne,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/australia/9life-melbourne.png,auto
 685602,Lifestyle,At Home with Family Handyman US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/at-home-with-family-handyman.png,auto
@@ -4453,21 +4396,18 @@ channel_id,category,channel,logo,status
 4654553,Lifestyle,W Network CA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada/w-network.png,auto
 4698289,Lifestyle,Fashion TV,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/lifestyle/fashion-tv-lifestyle.png,set-manually
 5193309,Lifestyle,Fox Life,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/ex-yu/fox-life.png,auto
-5193354,Lifestyle,TLC HD TR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/tlc.png,auto
 5200216,Lifestyle,NET 5,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/lifestyle/net-5-lifestyle.png,set-manually
 5200231,Lifestyle,TLC,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/tlc.png,auto
 6176715,Lifestyle,Pink Style,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/ex-yu/pink-style.png,auto
 6188930,Lifestyle,Вопросы и ответы,,missing
-6188939,Lifestyle,Психология 21,,missing
+6188939,Lifestyle,Психология 21,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/russia/21.png,unverified
 6372254,Lifestyle,TLC West,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/tlc-west.png,auto
-6378974,Lifestyle,E!,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada/e.png,auto
 6422061,Lifestyle,Health,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/israel/health.png,auto
 6530574,Lifestyle,Gambero Rosso,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/italy/gambero-rosso.png,auto
 6537187,Lifestyle,Travel Channel,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/ex-yu/travel-channel-ex-yu.png,set-manually
 6666028,Lifestyle,K2 UA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/ex-ussr/k2-ua.png,auto
 6666032,Lifestyle,Liv FI,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/lifestyle/liv.png,auto
 6666056,Lifestyle,TLC,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/nordic/tlc-nordic.png,set-manually
-6848200,Lifestyle,ITVBe,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/uk/itvbe.png,auto
 6848239,Lifestyle,W,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/uk/w.png,auto
 685735,Movies,Canal+,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/movies/canal-plus.png,auto
 685736,Movies,Canal+,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/movies/canal-plus.png,auto
@@ -4495,7 +4435,6 @@ channel_id,category,channel,logo,status
 1033285,Movies,Charge,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/charge.png,auto
 1602320,Movies,TV1000,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/movies/tv1000-movies.png,set-manually
 1602321,Movies,TV1000 Action,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/russia/tv1000-action.png,auto
-2168204,Movies,AMC,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/amc.png,auto
 2190846,Movies,5 Star Max (East),https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/movies/5-star-max.png,auto
 2190848,Movies,ActionMax (East),https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/actionmax.png,auto
 2190853,Movies,AMC (East) US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/amc.png,auto
@@ -4547,12 +4486,8 @@ channel_id,category,channel,logo,status
 6368869,Movies,Showtime Showcase (West) US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/showtime-showcase.png,auto
 6368871,Movies,Showtime Women (West) US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/movies/showtime-women.png,auto
 6368905,Movies,Starz (West) US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/starz.png,auto
-6368944,Movies,Telecine Fun,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/brazil/telecine-fun.png,auto
-6375545,Movies,HBO Plus,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/brazil/hbo-plus.png,auto
-6375665,Movies,Space,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/brazil/space.png,auto
 6375731,Movies,Zee Cinema,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/movies/zee-cinema-movies.png,set-manually
 6418744,Movies,Yam Tichoni,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/israel/yam-tichoni.png,auto
-6514886,Movies,Nova Cinema 2 GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/greece/nova-cinema-2.png,auto
 6527060,Movies,AMC RO,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/movies/amc-movies.png,set-manually
 6533634,Movies,CINE + CLUB,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/france/cine-club.png,auto
 6643282,Movies,TNT,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/tnt.png,auto
@@ -4563,33 +4498,37 @@ channel_id,category,channel,logo,status
 6970823,Movies,Shorts TV,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/movies/shorts-tv-movies.png,set-manually
 7038662,Movies,Nova Cinema 4 GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/greece/nova-cinema-4.png,auto
 7332622,Movies,National Geographic,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/russia/national-geographic-russia.png,set-manually
-7330079,Movies,TVCine 2 PT,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/movies/tvcine-2-movies.png,set-manually
-7349216,Movies,FOX Movies,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/ex-yu/fox-movies.png,auto
 7369027,Movies,Cosmote Cinema 1 GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/movies/cosmote-cinema-1.png,unverified
-7375813,Movies,Cosmote Cinema 3 GR,,missing
-7438986,Movies,Talking Pictures TV,,missing
-7467713,Movies,MTV Igman,,missing
-7471569,Movies,Primafila 04,,missing
+7375813,Movies,Cosmote Cinema 3 GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/movies/cosmote-cinema-1.png,unverified
+7438986,Movies,Talking Pictures TV,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/uk/talking-pictures-tv.png,auto
+7467713,Movies,MTV Igman,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/movies/mtv-igman.png,auto
+7471569,Movies,Primafila 04,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/italy/primafila-03.png,unverified
 7507186,Movies,Cinestar Action,,missing
-7504436,Movies,Cinestar Action,,missing
-7517989,Movies,MGM US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/mgm.png,auto
-7517998,Movies,Movistar Accion,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/spain/movistar-accion.png,auto
-7518001,Movies,Nova Cinema 1 GR,,missing
-7558043,Movies,Poljoprivredna TV HR,,missing
-7561926,Movies,Movistar DCine,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/spain/movistar-dcine.png,auto
-7568520,Movies,Cinema One,,missing
+7504436,Movies,Cinestar Action,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/movies/cinestar-action.png,auto
+7518001,Movies,Nova Cinema 1 GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/greece/nova-cinema-2.png,unverified
+7558043,Movies,Poljoprivredna TV HR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/russia/poljoprivredna-tv-hr.png,auto
+7568520,Movies,Cinema One,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/russia/cinema.png,unverified
 7568524,Movies,Cinemo,,missing
 7593894,Movies,TF1 Series Films,,missing
 7600059,Movies,Flix,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/flix.png,auto
-7600116,Movies,Nova Cinema 3 GR,,missing
-7609426,Movies,Nickelodeon,,missing
-7609460,Movies,Plama Plus RS,,missing
-7619038,Movies,Movistar Estrenos,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/spain/movistar-estrenos.png,auto
-7619061,Movies,Primafila 08,,missing
+7600116,Movies,Nova Cinema 3 GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/greece/nova-cinema-2.png,unverified
+7609426,Movies,Nickelodeon,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/nickelodeon.png,unverified
+7619061,Movies,Primafila 08,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/italy/primafila-03.png,unverified
+7644881,Movies,Sky Select 7,,missing
+7654190,Movies,Plama Plus RS,,missing
+7651486,Movies,MBC MAX,,missing
+7651496,Movies,Movistar Accion,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/spain/movistar-accion.png,unverified
+7651497,Movies,Movistar Estrenos,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/spain/movistar-estrenos.png,unverified
+7658131,Movies,FilmBox Premium,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/movies/filmbox-premium-movies.png,set-manually
+7658190,Movies,OCS Choc,,missing
+7687565,Movies,MBC 2,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/mbc-2.png,unverified
+7702396,Movies,AMC,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/amc.png,unverified
+7699702,Movies,AMC,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/amc.png,unverified
+7717581,Movies,Paramount Channel,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/latino/paramount-channel-co.png,unverified
+7751738,Movies,Cosmote Cinema 2 GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/movies/cosmote-cinema-1.png,unverified
 686109,Others,Church,,missing
 4647705,Others,Vision TV,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada/vision-tv.png,auto
 4875216,Others,Baraza TV GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/greece/baraza-tv.png,auto
-5499112,Others,SAT 7 TURK TR,,missing
 5512993,Others,SonLife Network,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/sonlife-network.png,auto
 6422222,Others,Kabal,,missing
 7242612,Others,High TV GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/others/high-tv.png,auto
@@ -4597,23 +4536,30 @@ channel_id,category,channel,logo,status
 7243230,Others,High TV GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/others/high-tv-others.png,set-manually
 7365284,Others,Alert Channel GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/spain/alert-channel.png,auto
 7372073,Others,Cosmote Cinema 1 GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/movies/cosmote-cinema-1.png,unverified
-7378950,Others,Cosmote Cinema 3 GR,,missing
-7398345,Others,Nova Life GR,,missing
+7378950,Others,Cosmote Cinema 3 GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/movies/cosmote-cinema-1.png,unverified
+7398345,Others,Nova Life GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/portuguese/nova-life.png,auto
 7410488,Others,4E TV GR,,missing
 7411122,Others,4E TV GR,,missing
-7422978,Others,COSMOTE SPORT 2 GR,,missing
-7441773,Others,COSMOTE SPORT 1 GR,,missing
-7468615,Others,MTV Igman,,missing
-7507509,Others,Nova Sports 5 GR,,missing
-7520988,Others,Nova Cinema 1 GR,,missing
-7520993,Others,Nova Sports 1 GR,,missing
-7533054,Others,COSMOTE SPORT 5 GR,,missing
-7584049,Others,Disney Junior GR,,missing
-7596667,Others,E GR,,missing
-7603026,Others,Nova Cinema 3 GR,,missing
+7422978,Others,COSMOTE SPORT 2 GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/cosmote-sport-4.png,unverified
+7468615,Others,MTV Igman,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/movies/mtv-igman.png,auto
+7507509,Others,Nova Sports 5 GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/nova-sports-2.png,unverified
+7520988,Others,Nova Cinema 1 GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/greece/nova-cinema-2.png,unverified
+7520993,Others,Nova Sports 1 GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/nova-sports-2.png,unverified
+7533054,Others,COSMOTE SPORT 5 GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/cosmote-sport-4.png,unverified
+7584049,Others,Disney Junior GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/kids/disney-junior.png,unverified
+7603026,Others,Nova Cinema 3 GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/greece/nova-cinema-2.png,unverified
 7603647,Others,The Word Network US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/the-word-network.png,auto
-7609705,Others,History Channel GR,,missing
 7610320,Others,EWTN Latin America,,missing
+7635368,Others,EuroSport 1 GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/eurosport-1.png,unverified
+7635385,Others,Nova Sports 4 GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/nova-sports-2.png,unverified
+7673567,Others,E GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada/e.png,unverified
+7690510,Others,History Channel GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/history-channel.png,unverified
+7702712,Others,COSMOTE SPORT 7 GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/cosmote-sport-7.png,unverified
+7727158,Others,COSMOTE SPORT 1 GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/cosmote-sport-4.png,unverified
+7727164,Others,COSMOTE SPORT 9 GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/cosmote-sport-9.png,unverified
+7744464,Others,NovaSports Prime GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/novasports-prime.png,unverified
+7754719,Others,Cosmote Cinema 2 GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/movies/cosmote-cinema-1.png,unverified
+7754725,Others,COSMOTE SPORT 6 GR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/sports/cosmote-sport-4.png,unverified
 686128,Outdoor,Охотник и Рыболов,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/russia/x-russia-43.png,set-manually
 863550,Outdoor,Wild TV,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada/wild-tv.png,auto
 1872472,Outdoor,OLN,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada/oln.png,auto
@@ -4639,76 +4585,11 @@ channel_id,category,channel,logo,status
 6104635,Series,AXN Spin,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/series/axn-spin-series.png,set-manually
 6173480,Series,Epic Drama,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/series/epic-drama-series.png,set-manually
 6418829,Series,Viva+,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/israel/viva-plus.png,auto
-5193896,Turkey,TLC HD TR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/turkey/tlc-turkey.png,set-manually
 5193897,Turkey,TRT 1 HD HAM,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/turkey/trt-1-ham.png,auto
 5193898,Turkey,TRT BELGESEL HD HAM,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/turkey/trt-belgesel-ham-turkey.png,set-manually
-5193899,Turkey,TRT BELGESEL LOCAL,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/turkey/trt-belgesel-ham-turkey.png,set-manually
-5193900,Turkey,TRT COCUK HD HAM,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/turkey/trt-cocuk-ham-turkey.png,set-manually
-5193901,Turkey,TRT HABER HD HAM,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/turkey/trt-haber-ham-turkey.png,set-manually
-5193902,Turkey,TRT SPOR HD HAM,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/turkey/trt-spor-ham-turkey.png,set-manually
-5200778,Turkey,DOST TV TR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/turkey/dost-tv.png,auto
-5200780,Turkey,GUNEYDOGU TV TR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/guneydogu-tv.png,auto
-5289605,Turkey,KUDUS TV TR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/turkey/kudus-tv.png,auto
-5314652,Turkey,KABE TV TR,,missing
 5387996,Turkey,BYZBOX HZ YUSUF TR,,missing
 5446231,Turkey,DIYANET TV TR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/turkey/diyanet-tv.png,auto
-5486316,Turkey,LALEGUL TV TR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/turkey/lalegul-tv.png,auto
-5486324,Turkey,MELTEM TV TR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/meltem-tv.png,auto
-5486338,Turkey,REDBOX ARABESK TV 7/24 TR,,missing
-5486339,Turkey,REDBOX TURKCE POP 7/24 TR,,missing
-5486350,Turkey,TV 5 SD TR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/entertainment/tv5.png,auto
-5499512,Turkey,BERAT TV TR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/turkey/berat-tv.png,auto
-5499522,Turkey,EDESSA TV TR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/turkey/edessa-tv.png,auto
-5499524,Turkey,HZ YUSUF TR,,missing
-5499525,Turkey,IKRA TV TR,,missing
-5499552,Turkey,REHBER TV TR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/turkey/rehber-tv.png,auto
-5499553,Turkey,SAT 7 TURK TR,,missing
-5532962,Turkey,BILAL SONSES MUZIKLERI TR,,missing
-5539910,Turkey,AJDA PEKKAN MUZIKLERI TR,,missing
-5539911,Turkey,BARIS MANCO MUZIKLERI TR,,missing
-5539912,Turkey,BEHIYE AKSOY MUZIKLERI TR,,missing
-5539916,Turkey,BURAY MUZIKLERI TR,,missing
-5546905,Turkey,PROTURK ALATURKA TR,,missing
-5546906,Turkey,PROTURK ARABESK  TR,,missing
-5546907,Turkey,PROTURK BÜLENT ERSOY TR,,missing
-5546908,Turkey,PROTURK MEYHANE ŞARKıLARı TR,,missing
-5546909,Turkey,PROTURK OYUN HAVALARı TR,,missing
-5546914,Turkey,PROTURK TÜRKÜ TR,,missing
-6817689,Turkey,ON 4 TV TR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/turkey/on-4-tv.png,auto
-7042687,Turkey,PROTURK TÜRK POP TR,,missing
-7100196,Turkey,SEMERKAND TV TR,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/turkey/semerkand-tv.png,auto
-7131996,Turkey,PROTURK ZEKI MÜREN TR,,missing
-7186832,Turkey,LIONBOX 80'LER TR,,missing
-7186833,Turkey,LIONBOX AHMET KAYA 1 TR,,missing
-7186834,Turkey,LIONBOX ANKARA HAVASI TR,,missing
-7186835,Turkey,LIONBOX ARABESK 1 TR,,missing
-7186836,Turkey,LIONBOX ARABESK 2 TR,,missing
-7186837,Turkey,LIONBOX FERDI TAYFUR 1 TR,,missing
-7186838,Turkey,LIONBOX IBRAHIM TATLISES 1 TR,,missing
-7186839,Turkey,LIONBOX KARADENIZ 1 TR,,missing
-7186840,Turkey,LIONBOX KARADENIZ 2 TR,,missing
-7186841,Turkey,LIONBOX KORAY AVCI 1 TR,,missing
-7186842,Turkey,LIONBOX MAHSUN KIRMIZIGUL 1 TR,,missing
-7186843,Turkey,LIONBOX MÜSLÜM GÜRSES 1 TR,,missing
-7186844,Turkey,LIONBOX RAP 1 TR,,missing
-7186845,Turkey,LIONBOX TURK HALK MUZIK 1 TR,,missing
-7186846,Turkey,LIONBOX TURKCE POP 2 TR,,missing
-7186847,Turkey,LIONBOX TURKCE POP 3 TR,,missing
-7186848,Turkey,LIONBOX TURKCE POP 4 TR,,missing
-7186849,Turkey,LIONBOX TURKCE POP TR,,missing
-7186850,Turkey,LIONBOX TURKU 1 TR,,missing
-7186851,Turkey,LIONBOX TURKU 2 TR,,missing
-7186852,Turkey,LIONBOX YEDITEPE KONSERLERI TR,,missing
-7270254,Turkey,PROTURK SANAT MÜZIĞI TR,,missing
-7353333,Turkey,PROTURK RAP TR,,missing
-7411596,Turkey,PROTURK SLOW TR,,missing
-7424066,Turkey,PROTURK 45 LIK TR,,missing
-7448813,Turkey,CAMIA TV TR,,missing
-7455545,Turkey,BULENT ERSOY MUZIKLERI TR,,missing
-7578406,Turkey,BYZBOX İLAHİ 4 TR,,missing
-7604046,Turkey,BYZBOX İLAHİ 1 TR,,missing
-7610733,Turkey,BYZBOX İLAHİ 5 TR,,missing
-7629707,Turkey,VAV TV TR,,missing
+7703758,Turkey,BYZBOX İLAHİ 1 TR,,missing
 4667934,Weather,Fox Weather US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/fox-weather.png,auto
 7067547,Weather,Meteo Media,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/canada/meteo-media.png,auto
 2269678,Mainstream Sports Networks (Events),Amazon 007,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/mainstream-sports-networks-events/amazon-007.png,unverified
@@ -4743,28 +4624,28 @@ channel_id,category,channel,logo,status
 2269707,Mainstream Sports Networks (Events),Amazon 036,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/mainstream-sports-networks-events/amazon-036.png,unverified
 2269708,Mainstream Sports Networks (Events),Amazon 037,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/mainstream-sports-networks-events/amazon-037.png,unverified
 2269709,Mainstream Sports Networks (Events),Amazon 038,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/mainstream-sports-networks-events/amazon-038.png,unverified
-2269732,Mainstream Sports Networks (Events),DAZN 082,,missing
-2269736,Mainstream Sports Networks (Events),DAZN 084,,missing
-2269738,Mainstream Sports Networks (Events),DAZN 085,,missing
-2269740,Mainstream Sports Networks (Events),DAZN 086 CA,,missing
-2269742,Mainstream Sports Networks (Events),DAZN 087,,missing
-2269743,Mainstream Sports Networks (Events),DAZN 087,,missing
-2269744,Mainstream Sports Networks (Events),DAZN 088,,missing
-2269746,Mainstream Sports Networks (Events),DAZN 089,,missing
-2269747,Mainstream Sports Networks (Events),DAZN 089,,missing
-2269748,Mainstream Sports Networks (Events),DAZN 090,,missing
-2269749,Mainstream Sports Networks (Events),DAZN 090,,missing
-2269750,Mainstream Sports Networks (Events),DAZN 091,,missing
-2269751,Mainstream Sports Networks (Events),DAZN 091,,missing
-2269752,Mainstream Sports Networks (Events),DAZN 092,,missing
-2269753,Mainstream Sports Networks (Events),DAZN 092,,missing
-2269754,Mainstream Sports Networks (Events),DAZN 093,,missing
-2269756,Mainstream Sports Networks (Events),DAZN 094,,missing
-2269758,Mainstream Sports Networks (Events),DAZN 095,,missing
-2269760,Mainstream Sports Networks (Events),DAZN 096,,missing
-2269762,Mainstream Sports Networks (Events),DAZN 097,,missing
-2269764,Mainstream Sports Networks (Events),DAZN 098,,missing
-2269766,Mainstream Sports Networks (Events),DAZN 099,,missing
+2269732,Mainstream Sports Networks (Events),DAZN 082,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/latin-and-spanish-language-events/dazn-082.png,unverified
+2269736,Mainstream Sports Networks (Events),DAZN 084,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/latin-and-spanish-language-events/dazn-084.png,unverified
+2269738,Mainstream Sports Networks (Events),DAZN 085,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/latin-and-spanish-language-events/dazn-085.png,unverified
+2269740,Mainstream Sports Networks (Events),DAZN 086 CA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/latin-and-spanish-language-events/dazn-086.png,unverified
+2269742,Mainstream Sports Networks (Events),DAZN 087,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/latin-and-spanish-language-events/dazn-087.png,unverified
+2269743,Mainstream Sports Networks (Events),DAZN 087,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/latin-and-spanish-language-events/dazn-087.png,unverified
+2269744,Mainstream Sports Networks (Events),DAZN 088,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/latin-and-spanish-language-events/dazn-088.png,unverified
+2269746,Mainstream Sports Networks (Events),DAZN 089,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/latin-and-spanish-language-events/dazn-089.png,unverified
+2269747,Mainstream Sports Networks (Events),DAZN 089,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/latin-and-spanish-language-events/dazn-089.png,unverified
+2269748,Mainstream Sports Networks (Events),DAZN 090,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/latin-and-spanish-language-events/dazn-090.png,unverified
+2269749,Mainstream Sports Networks (Events),DAZN 090,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/latin-and-spanish-language-events/dazn-090.png,unverified
+2269750,Mainstream Sports Networks (Events),DAZN 091,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/latin-and-spanish-language-events/dazn-091.png,unverified
+2269751,Mainstream Sports Networks (Events),DAZN 091,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/latin-and-spanish-language-events/dazn-091.png,unverified
+2269752,Mainstream Sports Networks (Events),DAZN 092,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/latin-and-spanish-language-events/dazn-092.png,unverified
+2269753,Mainstream Sports Networks (Events),DAZN 092,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/latin-and-spanish-language-events/dazn-092.png,unverified
+2269754,Mainstream Sports Networks (Events),DAZN 093,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/latin-and-spanish-language-events/dazn-093.png,unverified
+2269756,Mainstream Sports Networks (Events),DAZN 094,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/latin-and-spanish-language-events/dazn-094.png,unverified
+2269758,Mainstream Sports Networks (Events),DAZN 095,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/latin-and-spanish-language-events/dazn-095.png,unverified
+2269760,Mainstream Sports Networks (Events),DAZN 096,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/latin-and-spanish-language-events/dazn-096.png,unverified
+2269762,Mainstream Sports Networks (Events),DAZN 097,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/latin-and-spanish-language-events/dazn-097.png,unverified
+2269764,Mainstream Sports Networks (Events),DAZN 098,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/latin-and-spanish-language-events/dazn-098.png,unverified
+2269766,Mainstream Sports Networks (Events),DAZN 099,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/latin-and-spanish-language-events/dazn-099.png,unverified
 2269838,Mainstream Sports Networks (Events),ESPN 0477,,missing
 2269846,Mainstream Sports Networks (Events),ESPN 0485,,missing
 2269862,Mainstream Sports Networks (Events),ESPN 0501,,missing
@@ -5045,19 +4926,43 @@ channel_id,category,channel,logo,status
 6015771,Mainstream Sports Networks (Events),Dazn | FIFA U_17 World Cup Qatar 2026™ | Qatar U17 vs. Egypt U17,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/mainstream-sports-networks-events/fifa-u-17-world-cup-qatar-2026-qatar-u17-vs-egypt-u17.jpg,auto
 6015773,Mainstream Sports Networks (Events),Dazn | Frauen Bundesliga | Leipzig vs. Wolfsburg,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/mainstream-sports-networks-events/frauen-bundesliga-leipzig-vs-wolfsburg.jpg,auto
 6015777,Mainstream Sports Networks (Events),Dazn | LPB | Benfica vs. Ovarense,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/mainstream-sports-networks-events/lpb-benfica-vs-ovarense.jpg,auto
-7607158,Mainstream Sports Networks (Events),Dazn | FIFA U_17 World Cup Qatar 2026™ | Mali U17 vs. Venezuela U17,,missing
-7607162,Mainstream Sports Networks (Events),Dazn | Riyadh Season Horse Racing | Riyadh Crown Series: 1st Leg,,missing
-7613843,Mainstream Sports Networks (Events),Dazn | FIFA U_17 World Cup Qatar 2026™ | Greece U17 vs. Senegal U17,,missing
-7613845,Mainstream Sports Networks (Events),Dazn | FIFA U_17 World Cup Qatar 2026™ | Mali U17 vs. Venezuela U17,,missing
-7613849,Mainstream Sports Networks (Events),Dazn | Riyadh Season Horse Racing | Riyadh Crown Series: 1st Leg,,missing
-7614114,Mainstream Sports Networks (Events),Skechers World Champions Cup supporting Shriners Children`s (Day Two) Dec 04 8:30AM ET,,missing
-7619410,Mainstream Sports Networks (Events),Dazn | FIFA U_17 World Cup Qatar 2026™ | Greece U17 vs. Senegal U17,,missing
-7619416,Mainstream Sports Networks (Events),Dazn | Pro Padel League  | PPL Miami _ Day 2,,missing
-7619417,Mainstream Sports Networks (Events),Dazn | Pro Padel League | PPL Miami _ Day 2,,missing
-7626213,Mainstream Sports Networks (Events),Marquette vs. Xavier Dec 04 11:00AM ET,,missing
-7626389,Mainstream Sports Networks (Events),The Golics Dec 04 10:00AM ET,,missing
-7626390,Mainstream Sports Networks (Events),The Raptors Show: Dec. 4,,missing
-7626391,Mainstream Sports Networks (Events),Track & Field: Clemson Opener (Clemson Opener),,missing
+7718215,Mainstream Sports Networks (Events),STAN | Cape Town • Day 1 (Session 1)  World Rugby Sevens Series 2026/27,,missing
+7730972,Mainstream Sports Networks (Events),STAN | Cape Town • Day 1 (Session 1)  World Rugby Sevens Series 2026/27,,missing
+7741922,Mainstream Sports Networks (Events),Dazn | Rajadamnern World Series Muay Thai | RWS Superfight: Kan Nakamura vs. Samingdet,,missing
+7741923,Mainstream Sports Networks (Events),Dazn | Rajadamnern World Series Muay Thai | RWS Superfight: Kan Nakamura vs. Samingdet,,missing
+7742192,Mainstream Sports Networks (Events),STAN | Chelsea v Liverpool  Premier League Matchweek 14 2026/2027,,missing
+7747558,Mainstream Sports Networks (Events),Dazn | Riyadh Season Horse Racing | Prince Fahad Bin Jalawi Cup,,missing
+7747559,Mainstream Sports Networks (Events),Dazn | Riyadh Season Horse Racing | Prince Fahad Bin Jalawi Cup,,missing
+7747584,Mainstream Sports Networks (Events),England vs. Croatia,,missing
+7747752,Mainstream Sports Networks (Events),Peacock | SS World Cup: Heerenveen Day 2,,missing
+7747829,Mainstream Sports Networks (Events),Racing Santander vs. Deportivo A Coruña (Matchday #15) Dec 05 7:50AM ET,,missing
+7752184,Mainstream Sports Networks (Events),Dazn | Bundesliga | Augsburg vs. Köln,,missing
+7752185,Mainstream Sports Networks (Events),Dazn | Bundesliga | Leipzig vs. Mainz,,missing
+7752186,Mainstream Sports Networks (Events),Dazn | Bundesliga | Leverkusen vs. Mönchengladbach,,missing
+7752187,Mainstream Sports Networks (Events),Dazn | Bundesliga | Union Berlin vs. Hamburg,,missing
+7752188,Mainstream Sports Networks (Events),Dazn | Bundesliga Conference | Bundesliga Conference | Matchday 12,,missing
+7752192,Mainstream Sports Networks (Events),Dazn | LPB | Sporting vs. Porto,,missing
+7752193,Mainstream Sports Networks (Events),Dazn | National Havoc Robot League | National Havoc Robot League 2026 _ Finals _ KO Show,,missing
+7752194,Mainstream Sports Networks (Events),Dazn | National League | Solihull Moors vs. Eastleigh,,missing
+7752195,Mainstream Sports Networks (Events),Dazn | National League | Southend vs. Harrogate,,missing
+7752196,Mainstream Sports Networks (Events),Dazn | National League | Worthing vs. Boston,,missing
+7752197,Mainstream Sports Networks (Events),Dazn | Premier League | Bournemouth vs. Hull,,missing
+7752202,Mainstream Sports Networks (Events),Dazn | Serie A | Monza vs. Como,,missing
+7752226,Mainstream Sports Networks (Events),En Español_Rayo Vallecano vs. Levante UD (Fecha #15) Dec 05 10:00AM ET,,missing
+7752330,Mainstream Sports Networks (Events),FA Cup Round 2 Goals Show Dec 05 9:45AM ET,,missing
+7752331,Mainstream Sports Networks (Events),Football: College GameDay Built by The Home Depot (College GameDay Built by The Home Depot),,missing
+7752332,Mainstream Sports Networks (Events),Football: College GameDay Built by The Home Depot (College GameDay Built by The Home Depot),,missing
+7752333,Mainstream Sports Networks (Events),Gloucester Rugby vs. Newcastle Red Bulls,,missing
+7752334,Mainstream Sports Networks (Events),Goals Show,,missing
+7752335,Mainstream Sports Networks (Events),Grand Slam of Curling: Open (Tiebreaker (if necessary)) Dec 05 10:00AM ET,,missing
+7752336,Mainstream Sports Networks (Events),Paramount | Monza vs. Como,,missing
+7752337,Mainstream Sports Networks (Events),Paramount | UFC Fight Night em Português,,missing
+7752338,Mainstream Sports Networks (Events),Paramount | UFC Fight Night en Español,,missing
+7752400,Mainstream Sports Networks (Events),Peacock | Aston Villa v. Crystal Palace,,missing
+7752401,Mainstream Sports Networks (Events),Peacock | Man United v. Coventry City,,missing
+7752483,Mainstream Sports Networks (Events),STAN | Gloucester v Newcastle  PREM Rugby Round 6 2026/27,,missing
+7752484,Mainstream Sports Networks (Events),STAN | Harlequins v Leicester  PREM Rugby Round 6 2026/27,,missing
+7752522,Mainstream Sports Networks (Events),Track & Field: Commodore Winter Challenge (Commodore Winter Challenge),,missing
 2271133,Tennis & Racquet Sports (Events),TENNIS ch,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/tennis-and-racquet-sports-events/tennis.png,auto
 2271134,Tennis & Racquet Sports (Events),TENNIS ch,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/tennis-and-racquet-sports-events/tennis.png,auto
 2271135,Tennis & Racquet Sports (Events),TENNIS ch,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/tennis-and-racquet-sports-events/tennis.png,auto
@@ -5400,7 +5305,6 @@ channel_id,category,channel,logo,status
 2270874,Major League Sports (Events),NHL 098,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/major-league-sports-events/nhl-098.png,auto
 2270875,Major League Sports (Events),NHL 099,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/major-league-sports-events/nhl-099.png,auto
 2270876,Major League Sports (Events),NHL 100,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/major-league-sports-events/nhl-100.png,auto
-7072013,Major League Sports (Events),(NBA 09) |  (2098-12-31 08:00:03),,missing
 2270877,College & Minor Leagues (Events),OHL niagara,,missing
 2270878,College & Minor Leagues (Events),OHL windsor,,missing
 2270879,College & Minor Leagues (Events),QMJHL baie,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/college-and-minor-leagues-events/qmjhl-baie.png,auto
@@ -5535,8 +5439,8 @@ channel_id,category,channel,logo,status
 2271130,Latin & Spanish-Language (Events),VIX 020,,missing
 2271131,Latin & Spanish-Language (Events),VIX 021,,missing
 2271132,Latin & Spanish-Language (Events),VIX 022,,missing
-7615456,Latin & Spanish-Language (Events),VIX | Grecia vs. Senegal,,missing
-7621018,Latin & Spanish-Language (Events),VIX | Serbia vs. Francia,,missing
+7749093,Latin & Spanish-Language (Events),Fanatiz | Orlando Pirates vs RSB Berkane,,missing
+7749094,Latin & Spanish-Language (Events),Fanatiz | Singida Black Stars vs Belouizdad,,missing
 2271191,Football (Soccer) (Events),FIFA 046,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/football-soccer-events/fifa-046.png,auto
 2271192,Football (Soccer) (Events),FIFA 093,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/football-soccer-events/fifa-093.png,auto
 2271193,Football (Soccer) (Events),FIFA 094,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/football-soccer-events/fifa-094.png,auto
