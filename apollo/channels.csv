@@ -1,5 +1,5 @@
 channel_id,category,channel,logo,status
-3,US,ABC News Live,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/abc-news-live.png,auto
+3,US,ABC News Live,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/abc-news-live.png,manual
 5,US,Adult Swim,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/adult-swim.png,auto
 8,US,AMC+,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/amc-plus.png,auto
 9,US,American Heroes Channel US,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/american-heroes-channel-us.png,set-manually
@@ -1334,7 +1334,7 @@ channel_id,category,channel,logo,status
 7662587,Music,ABC Spark CA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us-local/abc-spark.png,auto
 7709901,Music,FOX News,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/fox-news.png,unverified
 7722041,Music,DIY Network CA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/music/diy-network.png,unverified
-1083,News,ABC News Live,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/abc-news-live.png,auto
+1083,News,ABC News Live,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/us/abc-news-live.png,manual
 1084,News,AccuWeather,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/news/accuweather.png,auto
 1085,News,BBC News,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/news/bbc-news.png,auto
 1086,News,BBC World CA,https://raw.githubusercontent.com/mlp2069/tv-logos/main/apollo/news/bbc-world-news.png,set-manually
